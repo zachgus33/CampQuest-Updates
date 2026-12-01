@@ -11,16 +11,16 @@
       "localizedDescription": "Offline camping maps, saved spots, and trip tracking.",
       "iconURL": "https://raw.githubusercontent.com/zachgus33/CampQuest-Updates/main/icon.png",
       "tintColor": "294d3d",
-      "version": "1.0.23",
-      "versionDate": "2026-12-01T11:53:45Z",
+      "version": "1.0.24",
+      "versionDate": "2026-12-01T11:59:34Z",
       "downloadURL": "https://raw.githubusercontent.com/zachgus33/CampQuest-Updates/main/CampQuest.ipa",
-      "size": 5650602,
+      "size": 5663037,
       "versions": [
         {
-          "version": "1.0.23",
-          "date": "2026-12-01T11:53:45Z",
+          "version": "1.0.24",
+          "date": "2026-12-01T11:59:34Z",
           "downloadURL": "https://raw.githubusercontent.com/zachgus33/CampQuest-Updates/main/CampQuest.ipa",
-          "size": 5650602,
+          "size": 5663037,
           "localizedDescription": "Latest CampQuest build. Sign with your own Apple developer certificate.",
           "minOSVersion": "17.0"
         }
