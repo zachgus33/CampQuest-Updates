@@ -66,6 +66,9 @@ jobs:
           cp -R build/Build/Products/Release-iphoneos/CoMaps.app Payload/
           cp -R ../camping-lists Payload/CoMaps.app/CampQuestCamps
           /usr/libexec/PlistBuddy -c 'Set :CFBundleDisplayName CampQuest Maps' Payload/CoMaps.app/Info.plist
+          for INFO in Payload/CoMaps.app/Info.plist Payload/CoMaps.app/PlugIns/*.appex/Info.plist; do
+            if [ -f "$INFO" ]; then /usr/libexec/PlistBuddy -c "Set :CFBundleVersion $GITHUB_RUN_NUMBER" "$INFO"; fi
+          done
           zip -qry CoMaps-navigation-foundation.ipa Payload
       - name: Upload IPA artifact
         uses: actions/upload-artifact@v4
