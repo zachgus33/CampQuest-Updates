@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Add a CoMaps-based build to the existing OSign source without deleting other apps."""
+"""Publish the CoMaps-based app as the single CampQuest listing."""
 import datetime
 import json
 import os
@@ -30,7 +30,7 @@ app = {'name': 'CampQuest Maps', 'bundleIdentifier': 'com.campquest.navigation',
        'iconURL': root + 'icon.png', 'tintColor': '294d3d', 'version': version, 'buildVersion': build_version, 'versionDate': now,
        'downloadURL': url, 'size': release['size'], 'versions': [release]}
 source = json.loads(source_path.read_text())
-source['apps'] = [a for a in source.get('apps', []) if a.get('bundleIdentifier') != app['bundleIdentifier']] + [app]
+source['apps'] = [a for a in source.get('apps', []) if a.get('bundleIdentifier') not in (app['bundleIdentifier'], 'com.campquest.app')] + [app]
 if not external_url:
     shutil.copyfile(ipa, feed / 'CampQuest-Maps.ipa')
 source_path.write_text(json.dumps(source, indent=2) + '\n')
