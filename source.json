@@ -25,6 +25,31 @@
           "minOSVersion": "17.0"
         }
       ]
+    },
+    {
+      "name": "CampQuest Maps",
+      "bundleIdentifier": "com.campquest.navigation",
+      "developerName": "CampQuest / CoMaps contributors",
+      "subtitle": "Offline maps and camping reports",
+      "localizedDescription": "Based on CoMaps and OpenStreetMap. Camping reports require independent access verification.",
+      "iconURL": "https://raw.githubusercontent.com/zachgus33/CampQuest-Updates/main/icon.png",
+      "tintColor": "294d3d",
+      "version": "2026.01.01",
+      "buildVersion": "0",
+      "versionDate": "2026-12-01T13:45:00Z",
+      "downloadURL": "https://github.com/zachgus33/CampQuest-Updates/releases/download/navigation-test-46651374916/CoMaps-navigation-foundation.ipa",
+      "size": 98961255,
+      "versions": [
+        {
+          "version": "2026.01.01",
+          "buildVersion": "0",
+          "date": "2026-12-01T13:45:00Z",
+          "downloadURL": "https://github.com/zachgus33/CampQuest-Updates/releases/download/navigation-test-46651374916/CoMaps-navigation-foundation.ipa",
+          "size": 98961255,
+          "localizedDescription": "CoMaps-based test build with CampQuest camping reports. Test offline before use.",
+          "minOSVersion": "15.6"
+        }
+      ]
     }
   ],
   "news": []
