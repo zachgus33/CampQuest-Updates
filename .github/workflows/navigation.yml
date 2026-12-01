@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - 'campquest-build/**'
+      - 'community-sites.json'
+      - 'icon.png'
       - '.github/workflows/navigation.yml'
 permissions:
   contents: write
