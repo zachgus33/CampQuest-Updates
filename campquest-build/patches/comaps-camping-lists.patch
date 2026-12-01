@@ -1,0 +1,81 @@
+diff --git a/iphone/Maps/Bookmarks/Categories/BMCModels.swift b/iphone/Maps/Bookmarks/Categories/BMCModels.swift
+index e29ba58..ba4ab3b 100644
+--- a/iphone/Maps/Bookmarks/Categories/BMCModels.swift
++++ b/iphone/Maps/Bookmarks/Categories/BMCModels.swift
+@@ -11,6 +11,7 @@ enum BMCAction: BMCModel {
+   case create
+   case exportAll
+   case `import`
++  case campingReports
+   case recentlyDeleted(Int)
+ }
+ 
+@@ -23,6 +24,8 @@ extension BMCAction {
+       return L("bookmarks_export")
+     case .import:
+       return L("bookmarks_import")
++    case .campingReports:
++      return "CampQuest camping reports"
+     case .recentlyDeleted(let count):
+       return L("bookmarks_recently_deleted") + " (\(count))"
+     }
+@@ -34,7 +37,7 @@ extension BMCAction {
+       return UIImage(named: "ic24PxAddCopy")!
+     case .exportAll:
+       return UIImage(named: "ic24PxShare")!
+-    case .import:
++    case .import, .campingReports:
+       return UIImage(named: "ic24PxImport")!
+     case .recentlyDeleted:
+       return UIImage(named: "ic_route_manager_trash_open")!
+diff --git a/iphone/Maps/Bookmarks/Categories/BMCView/BMCViewController.swift b/iphone/Maps/Bookmarks/Categories/BMCView/BMCViewController.swift
+index fa3ebcd..27ce7aa 100644
+--- a/iphone/Maps/Bookmarks/Categories/BMCView/BMCViewController.swift
++++ b/iphone/Maps/Bookmarks/Categories/BMCView/BMCViewController.swift
+@@ -101,6 +101,26 @@ final class BMCViewController: MWMViewController {
+     }
+   }
+ 
++  private func showCampingReports(anchor: UIView?) {
++    guard let directory = Bundle.main.resourceURL?.appendingPathComponent("CampQuestCamps", isDirectory: true),
++          let files = try? FileManager.default.contentsOfDirectory(at: directory, includingPropertiesForKeys: nil) else { return }
++    let lists = files.filter { $0.pathExtension.lowercased() == "kmz" }.sorted { $0.lastPathComponent < $1.lastPathComponent }
++    let sheet = UIAlertController(title: "CampQuest camping reports", message: "Choose a list to add. Places are reports; verify camping permission and current access.", preferredStyle: .actionSheet)
++    if let popover = sheet.popoverPresentationController {
++      popover.sourceView = anchor ?? view
++      popover.sourceRect = (anchor ?? view).bounds
++    }
++    for url in lists {
++      let code = url.deletingPathExtension().lastPathComponent.replacingOccurrences(of: "CampQuest-", with: "")
++      let title = Locale.current.localizedString(forRegionCode: code) ?? code
++      sheet.addAction(UIAlertAction(title: title, style: .default) { [weak self] _ in
++        self?.viewModel.importCategories(from: [url])
++      })
++    }
++    sheet.addAction(UIAlertAction(title: L("cancel"), style: .cancel))
++    present(sheet, animated: true)
++  }
++
+   private func openCategorySettings(category: BookmarkGroup) {
+     let settingsController = CategorySettingsViewController(bookmarkGroup: BookmarksManager.shared().category(withId: category.categoryId))
+     settingsController.delegate = self
+@@ -276,6 +296,7 @@ extension BMCViewController: UITableViewDelegate {
+       case .create: createNewCategory()
+       case .exportAll: shareAllCategories(anchor: tableView.cellForRow(at: indexPath))
+       case .import: showImportDialog()
++      case .campingReports: showCampingReports(anchor: tableView.cellForRow(at: indexPath))
+       default:
+         assertionFailure()
+       }
+diff --git a/iphone/Maps/Bookmarks/Categories/BMCViewModel/BMCDefaultViewModel.swift b/iphone/Maps/Bookmarks/Categories/BMCViewModel/BMCDefaultViewModel.swift
+index 6198d69..d9c82ce 100644
+--- a/iphone/Maps/Bookmarks/Categories/BMCViewModel/BMCDefaultViewModel.swift
++++ b/iphone/Maps/Bookmarks/Categories/BMCViewModel/BMCDefaultViewModel.swift
+@@ -34,6 +34,7 @@ final class BMCDefaultViewModel: NSObject {
+   private func getActions() -> [BMCAction] {
+     var actions: [BMCAction] = [.create]
+     actions.append(.import)
++    actions.append(.campingReports)
+     if !manager.areAllCategoriesEmpty() {
+       actions.append(.exportAll)
+     }

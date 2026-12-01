@@ -1,0 +1,2442 @@
+[
+  {
+    "id": "d6d8ddb6-fe13-54c5-a456-4741167077e9",
+    "name": "WEST TOWER",
+    "latitude": 30.3247,
+    "longitude": -82.5582,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Yes, drinking water is available from a hand pump\nhttps://www.fs.usda.gov/r08/florida/recreation/west-tower-hunt-camp",
+    "saved": false,
+    "sourceID": "{6EB3DC6F-C913-4A39-A8C3-EB4596D92C8F}",
+    "details": {
+      "Overview": "WEST TOWER CAMPGROUND",
+      "Fees": "No fees are required for this site",
+      "Hours": "Open 24 hours/day",
+      "Water": "Yes, drinking water is available from a hand pump",
+      "Restrooms": "Flush toilet(s)",
+      "Directions": "located on FR 233 approximately 1/2 mile N of FR 236",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/r08/florida/recreation/west-tower-hunt-camp"
+  },
+  {
+    "id": "2769169d-79fe-51df-b23a-4c861bea98e3",
+    "name": "MOORE LAKE",
+    "latitude": 30.39186798,
+    "longitude": -84.40739157,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{86B6A725-CCAD-4A41-B299-AE942D9955A0}",
+    "details": {
+      "Overview": "MOORE LAKE (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "19573c57-19b3-5aa8-9dac-716b6e38ba35",
+    "name": "FORE LAKE",
+    "latitude": 29.27023333,
+    "longitude": -81.91848333,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Yes, drinking water is available from faucets\nhttps://www.fs.usda.gov/recarea/florida/recarea/?recid=83687",
+    "saved": false,
+    "sourceID": "{76FBE4FC-1ECF-4A61-BCD1-5236E66B8F52}",
+    "details": {
+      "Overview": "In the stillness of the morning fog, a red-shouldered hawk calls out with an echo across Fore Lake. Bounded by marshes, this lake in a scrub ecosystem is an excellent spot for birding from the shores of Fore Lake Recreation Area, where visitors can picnic and swim, or make a night of it in one of the 31 campsites tucked away between the saw palmetto and oak trees. Bring your fishing gear to make full use of the pier and canoe launch area.",
+      "Fees": "Overnight Use:\nSingle Site: $20 per night\nSingle Site with electric hook-up: $36 per night",
+      "Hours": "Campground and Day use: Day use sunrise to sunset. Camping quiet hours 10 p.m. to 6 a.m.",
+      "Water": "Yes, drinking water is available from faucets",
+      "Restrooms": "Flush toilet(s)",
+      "Directions": "8 miles North of Hwy 40 off of HWY 314 on the west side of road",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/recarea/florida/recarea/?recid=83687"
+  },
+  {
+    "id": "b81c78bb-7e07-5029-a5a3-f6d91ae6aaa8",
+    "name": "POPE STILL HUNT CAMP",
+    "latitude": 30.22405744,
+    "longitude": -84.47583496,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{15853488-F185-4D30-B8F1-2AF43849376B}",
+    "details": {
+      "Overview": "POPE STILL HUNT CAMP (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "19035188-cb2e-5183-864d-dac9acbcdb1c",
+    "name": "DOG LAKE DAY USE AREA",
+    "latitude": 30.37672014,
+    "longitude": -84.39869986,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{A14782F9-E3C0-431E-ADB1-6A89DC3431DA}",
+    "details": {
+      "Overview": "DOG LAKE DAY USE AREA (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "b9b3deca-c98b-59c1-8085-0e7c87cceb36",
+    "name": "SHANTY POND RECREATION AREA",
+    "latitude": 29.33256667,
+    "longitude": -81.7314,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: No water is available\n",
+    "saved": false,
+    "sourceID": "{B0D00FA3-5682-4E0C-B4F6-9D87774B9F25}",
+    "details": {
+      "Overview": "SHANTY POND RECREATION AREA",
+      "Hours": "Temporarily Closed",
+      "Water": "No water is available",
+      "Restrooms": "Vault toilet(s)",
+      "Operator": "US Forest Service"
+    },
+    "website": null
+  },
+  {
+    "id": "ba2ff7fa-8932-5fea-98d6-85257755988e",
+    "name": "TURKEY RUN PRIMITIVE CAMP",
+    "latitude": 30.28055556,
+    "longitude": -82.47916667,
+    "kind": "Developed",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: No drinking water is available\n",
+    "saved": false,
+    "sourceID": "{02BC386A-C196-4DFB-AE99-2135E4BBEF1F}",
+    "details": {
+      "Overview": "TURKEY RUN TRAILHEAD  FNST Camp Shelter with Kiosk",
+      "Fees": "No fees are required for this site",
+      "Hours": "Open 24 hours/day",
+      "Water": "No drinking water is available",
+      "Restrooms": "No restroom available",
+      "Directions": "located on CR 250 approximately 500 feet north of the intersection with SR 250-A",
+      "Operator": "US Forest Service"
+    },
+    "website": null
+  },
+  {
+    "id": "9a03be4f-a68e-5742-973f-464f2aebeba1",
+    "name": "52 LANDING",
+    "latitude": 29.0472,
+    "longitude": -81.508,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{7FCC4EE2-ADB1-42D5-A441-ED3CB6C30042}",
+    "details": {
+      "Overview": "52 LANDING (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "a9f17b5b-d069-5cd8-951f-44e98f67d002",
+    "name": "PINE CREEK HUNT CAMP",
+    "latitude": 30.24535331,
+    "longitude": -84.69750953,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{22207694-D10E-4963-9838-9BB9F5419FC8}",
+    "details": {
+      "Overview": "PINE CREEK HUNT CAMP (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "53cb84e1-3838-51fb-aca8-a04c6372145b",
+    "name": "SOUTH TOWER HUNT CAMP",
+    "latitude": 28.99966667,
+    "longitude": -81.77798333,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{D808AA51-1535-4D78-BED3-85A8C6338850}",
+    "details": {
+      "Overview": "SOUTH TOWER HUNT CAMP (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "d9c3b921-7a66-54ac-9f17-7ca401c7b503",
+    "name": "BIG GULLEY HUNT CAMP & BOAT RAMP",
+    "latitude": 30.24103819,
+    "longitude": -85.03038581,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{19439FEE-3A01-4795-ABD7-DF13EDF2B24B}",
+    "details": {
+      "Overview": "BIG GULLEY HUNT CAMP & BOAT RAMP (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "56b9520a-0b35-58bb-9dcc-f887b73b9e0d",
+    "name": "OTTER HUNT CAMP",
+    "latitude": 30.30765517,
+    "longitude": -84.61513784,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{B4D60A67-D974-4188-8A80-D252F9A42E96}",
+    "details": {
+      "Overview": "OTTER HUNT CAMP (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "24d48f63-ac91-5546-9bc5-ed3b971dba19",
+    "name": "DAVENPORT LANDING",
+    "latitude": 29.4722,
+    "longitude": -81.7735,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\nhttps://www.fs.usda.gov/r08/florida/recreation/davenport-landing",
+    "saved": false,
+    "sourceID": "{B6554AA0-E945-45BE-946E-4FED0A68100E}",
+    "details": {
+      "Overview": "Deep in the floodplain forest along the Ocklawaha River, Davenport Landing is a former steamboat stop along this twisting, winding waterway.  Three primitive campsites provide a stop for paddlers working their way along the river. BoatingPaddle your canoe or kayak across the beautiful waters of Davenport Landing in search of a quiet spot along the shoreline. FishingSitting along the Ocklawaha River, this is the perfect location to cast a line from the shallows for a chance to catch that big one.  Just keep an eye out for any alligators that may be roaming the area. HikingThe Davenport Landing Trail is a 0.6-mile interpretive walk to a former steamboat landing along the Ocklawaha River (1. 2 mile round-trip).  Since it is within the river's floodplain area, expect a high concentration of mosquitoes and dress / prepare accordingly. Interpretive Area;In addition to leading you to the site of a historic steamboat landing, interpretive information along the Davenport Landing Trail includes middens along the Ocklawaha River from the Timucuan period as well as a Civil War-era gravesite. Primitive Camping;Three primitive sites, maximum 15 people total (five per campsite).  Four-day stay limit. Primitive campsites can be used by individuals camping with tents or any motorized vehicle.  These specific areas in the forest offer no facilities. While any motorized vehicle is permitted in these primitive campsites, not all areas are accessible by all types of vehicles.  Sandy and narrow woods roads may make navigation difficult or impossible for some vehicles.  Visitors should treat these roads with cautious respect.",
+      "Fees": "No fees are required for this site",
+      "Restrictions": "Limit 15 people (5 per campsite).  Remember to remove all garbage and trash,  '||chr(39)||'pack it in, pack it out '||chr(39)||'."
+    },
+    "website": "https://www.fs.usda.gov/r08/florida/recreation/davenport-landing"
+  },
+  {
+    "id": "891311d2-ac1d-5623-b949-898b1b7d8587",
+    "name": "CLIFF LAKE HUNT CAMP",
+    "latitude": 30.13952186,
+    "longitude": -84.93254572,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{882B469E-4C10-4528-A8D9-ABD531BE1992}",
+    "details": {
+      "Overview": "CLIFF LAKE HUNT CAMP (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "1afb2eed-42b7-58da-8be4-8ba95dca356a",
+    "name": "SMITH CREEK HUNT CAMP & BOAT RAMP",
+    "latitude": 29.91882407,
+    "longitude": -85.01392172,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{329E3D32-F36F-4673-B002-896D6F910414}",
+    "details": {
+      "Overview": "SMITH CREEK HUNT CAMP & BOAT RAMP (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "71ee58d5-650e-5597-9872-761df3efa153",
+    "name": "MAGNOLIA HUNT CAMP",
+    "latitude": 30.07390413,
+    "longitude": -84.90087671,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{960D2ADC-A533-48A8-911E-DF946347DD0E}",
+    "details": {
+      "Overview": "MAGNOLIA HUNT CAMP (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "1104aa03-8519-5c66-8f92-574112c83f1e",
+    "name": "OPEN POND RECREATION AREA",
+    "latitude": 31.0915244,
+    "longitude": -86.5454038,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Yes, drinking water is available from faucets\nhttps://www.fs.usda.gov/r08/alabama/recreation/open-pond-recreation-area",
+    "saved": false,
+    "sourceID": "{1CA0E3C2-1194-4744-B219-5C70D885014A}",
+    "details": {
+      "Overview": "Scenic views, well-maintained facilities, and a diversity of recreational opportunities await you at Open Pond Recreation area.  The campground at Open Pond includes primitive sites as well as those with water and electric hook-ups, with easy access to boating, fishing, hiking, and bicycle riding.\nOpen Pond Recreation Area also includes a day-use area designed for peaceful picnicking with a panoramic view of Open Pond. A group shelter here was built in the 1930's by the Civilian Conservation Corps (CCC). It retains its original distinct design and is interesting to those who enjoy CCC history.",
+      "Fees": "Overnight Use:\nSingle Site: $16 per night",
+      "Hours": "Check in: 2:00 p.m.; Check-out: 12:00 p.m.; Quiet hours are 10:00 p.m. until 6:00 a.m.",
+      "Water": "Yes, drinking water is available from faucets",
+      "Restrooms": "Flush toilet(s)",
+      "Directions": "Take State Hwy 29 south out of Andalusia for approximately 9 miles, turn left travelling south on State HWY 137 for 5 miles, turn left on Open Pond Road for ¿¿ mile, turn right on Tower Road for 1 mile, turn right at the Open Pond Recreation Area sign.",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/r08/alabama/recreation/open-pond-recreation-area"
+  },
+  {
+    "id": "d3724a83-474e-59a6-851d-d7ce24902eb2",
+    "name": "OCEAN POND CAMPGROUND",
+    "latitude": 30.2394,
+    "longitude": -82.4327,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Yes, drinking water is available from faucets\nhttps://www.fs.usda.gov/r08/florida/recreation/ocean-pond-campground",
+    "saved": false,
+    "sourceID": "{B37AA9BF-6842-48DC-A37C-1B074B63A129}",
+    "details": {
+      "Overview": "OCEAN POND CAMPGROUND (Campground) 19 electric 26 water and 22 primitive",
+      "Fees": "Overnight Use:\nBackcountry Site: $12 per night\nSingle Site with water hook-up: $20 per night\nSingle Site with electric and water hook-ups: $30 per night\nDump Station: $5 per use (Non-Registered Guests)\nShowers: $5 per person per use",
+      "Hours": "Open 24 Hours/7 days",
+      "Restrictions": "Swimming Beach and Boat Ramp are for Campers.",
+      "Water": "Yes, drinking water is available from faucets",
+      "Restrooms": "Flush toilet(s)",
+      "Directions": "located at the intersection of CR 250 and FR 268",
+      "Activities": "BOATING | FISHING",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/r08/florida/recreation/ocean-pond-campground"
+  },
+  {
+    "id": "2ada808d-32e4-5ce5-a183-8013a65f6622",
+    "name": "COTTON LANDING HUNT CAMP",
+    "latitude": 30.0523686,
+    "longitude": -85.0718731,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{3CEE4FCC-44B1-4257-8A27-D2FD72AB838F}",
+    "details": {
+      "Overview": "COTTON LANDING HUNT CAMP (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "53022519-5c8b-5bd4-ae3d-f28d4ae08d02",
+    "name": "EAST TOWER",
+    "latitude": 30.3837,
+    "longitude": -82.3305,
+    "kind": "Developed",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: No drinking water is available\nhttps://www.fs.usda.gov/r08/florida/recreation/east-tower-hunt-camp",
+    "saved": false,
+    "sourceID": "{7E0F35BF-A51C-4879-9227-6C0077D8DAEB}",
+    "details": {
+      "Overview": "EAST TOWER CAMPGROUND",
+      "Fees": "No fees are required for this site",
+      "Hours": "Open 24 hours/day",
+      "Water": "No drinking water is available",
+      "Restrooms": "No restroom available",
+      "Directions": "located at the intersection of CR 250 and FR 202",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/r08/florida/recreation/east-tower-hunt-camp"
+  },
+  {
+    "id": "204a72a9-c8d2-5ba9-a4cb-6d9ccc78b6c3",
+    "name": "HICKORY LANDING CAMPGROUND",
+    "latitude": 29.98867724,
+    "longitude": -85.0130769,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not for drinking\nhttps://www.fs.usda.gov/recarea/florida/recarea/?recid=83580",
+    "saved": false,
+    "sourceID": "{AF39AA94-D69D-4057-9AB1-9BAEC85739C3}",
+    "details": {
+      "Overview": "Primary access to Owl Creek, Primitive camping and vault toilet",
+      "Fees": "Overnight Use:\nSingle Site: $5 per night",
+      "Hours": "Quiet hours are 10:00 p.m. until 6:00 a.m.",
+      "Water": "Not for drinking",
+      "Restrooms": "Vault toilet(s)",
+      "Directions": "2 miles south of Sumatra, W on FSR 101",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/recarea/florida/recarea/?recid=83580"
+  },
+  {
+    "id": "632d22ea-c09a-5aa6-a3e5-24c30c89edea",
+    "name": "PORTER HUNT CAMP & TRAILHEAD",
+    "latitude": 30.17662908,
+    "longitude": -84.6772169,
+    "kind": "Developed",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not for drinking\nhttps://www.fs.usda.gov/recarea/florida/recreation/camping-cabins/recarea/?recid=83737&actid=29",
+    "saved": false,
+    "sourceID": "{640CAE41-5889-47D1-B3AC-3B1E31951D9E}",
+    "details": {
+      "Overview": "Primary access to Porter Lake, Primitive camping and vault toilet",
+      "Fees": "No fees are required for this site",
+      "Hours": "Open 24 hours/day",
+      "Water": "Not for drinking",
+      "Restrooms": "Vault toilet(s)",
+      "Directions": "FH 13 just west of Smith Creek Hwy.",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/recarea/florida/recreation/camping-cabins/recarea/?recid=83737&actid=29"
+  },
+  {
+    "id": "63abcee7-1db3-5e08-92b4-b265c3309f32",
+    "name": "COBB HUNT CAMP",
+    "latitude": 30.2468,
+    "longitude": -82.4106,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: No drinking water is available\nhttps://www.fs.usda.gov/r08/florida/recreation/cobb-hunt-camp",
+    "saved": false,
+    "sourceID": "{AA911025-8E83-4957-A430-75772F5224E9}",
+    "details": {
+      "Overview": "COBB CAMPGROUND",
+      "Fees": "No fees are required for this site",
+      "Hours": "Open 24 hours/day",
+      "Water": "No drinking water is available",
+      "Restrooms": "No restroom available",
+      "Directions": "located on FR 235 approximately 1/2 mile north of intersection with CR 250-A",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/r08/florida/recreation/cobb-hunt-camp"
+  },
+  {
+    "id": "06c80e23-0935-51a1-ba27-95b7c0da4a2f",
+    "name": "HITCHCOCK HUNT CAMP & BOAT RAMP",
+    "latitude": 30.0809,
+    "longitude": -84.6509,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{14B978C3-4E7B-4420-B902-04EA4AAD9F9D}",
+    "details": {
+      "Overview": "HITCHCOCK HUNT CAMP & BOAT RAMP (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "adf6e7f8-4b60-5ca1-b3d8-61d44930b1db",
+    "name": "ALEXANDER SPRINGS",
+    "latitude": 29.07925,
+    "longitude": -81.57955,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Yes, drinking water is available from faucets\nhttps://www.fs.usda.gov/r08/florida/recreation/alexander-springs-campground",
+    "saved": false,
+    "sourceID": "{54FFF0D6-79A4-4A01-B2D5-B1D9E83F3281}",
+    "details": {
+      "Overview": "Alexander Springs Recreation Area is located in the Ocala National Forest near the beautiful, turquoise waters of Alexander Springs. With forested scenery and abundant water, the recreation area offers camping, swimming, canoeing, scuba diving (for certified divers), hiking, birding and wildlife viewing.",
+      "Fees": "Overnight Use:\nSingle Site: $36 per night",
+      "Hours": "Day use: Sunrise to Sunset, Camping: check in 2 p.m. checkout 11 a.m.",
+      "Water": "Yes, drinking water is available from faucets",
+      "Restrooms": "Flush toilet(s)",
+      "Directions": "CR-445 south of Astor",
+      "Operator": "Concessionaire"
+    },
+    "website": "https://www.fs.usda.gov/r08/florida/recreation/alexander-springs-campground"
+  },
+  {
+    "id": "c84f7c5b-883b-5e22-9e20-0a1a73fdb31a",
+    "name": "LAKE DELANCY EAST",
+    "latitude": 29.42971667,
+    "longitude": -81.78648333,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\nhttps://www.fs.usda.gov/r08/florida/recreation/lake-delancy-east-campground",
+    "saved": false,
+    "sourceID": "{808DC5C4-7C3A-4739-A3D7-631E52A50ED1}",
+    "details": {
+      "Overview": "Closed to the public",
+      "Hours": "Closed"
+    },
+    "website": "https://www.fs.usda.gov/r08/florida/recreation/lake-delancy-east-campground"
+  },
+  {
+    "id": "cd0f86ce-fdb4-59a4-85f9-0aa87d62f850",
+    "name": "SILVER LAKE",
+    "latitude": 30.405518,
+    "longitude": -84.406738,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{E01AF669-7CD4-4023-9DF2-2B1E425995E2}",
+    "details": {
+      "Overview": "SILVER LAKE (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "bbe37e79-cb59-5402-b72a-b3af1c4b4941",
+    "name": "CLEARWATER LAKE",
+    "latitude": 28.97891667,
+    "longitude": -81.5536,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Yes, drinking water is available from faucets\nhttps://www.fs.usda.gov/r08/florida/recreation/clearwater-lake-campground",
+    "saved": false,
+    "sourceID": "{CD5C7769-96BD-4B67-8F5A-8519FDDADD16}",
+    "details": {
+      "Overview": "Clearwater Lake Recreation Area offers a quiet getaway along the southeastern edge of the Ocala National Forest, just outside the community of Paisley, Florida. With a shaded campground, day use picnic area, beach and a nature trail that winds through the pine woods and scrub around Clearwater Lake, this facility has plenty of activities to keep campers occupied.",
+      "Fees": "Overnight Use:\nSingle Site: $36 per night",
+      "Hours": "Day use: Sunrise to Sunset, Camping: check in 2 p.m. checkout 11 a.m.",
+      "Water": "Yes, drinking water is available from faucets",
+      "Restrooms": "Flush toilet(s)",
+      "Directions": "CR-42 3 miles west of Paisley",
+      "Operator": "Concessionaire"
+    },
+    "website": "https://www.fs.usda.gov/r08/florida/recreation/clearwater-lake-campground"
+  },
+  {
+    "id": "1b574b2d-35f1-5f40-9b90-0a0ce04b3f38",
+    "name": "WIGGINS CAMPGROUND",
+    "latitude": 30.247,
+    "longitude": -82.5213,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: No drinking water is available\nhttps://www.fs.usda.gov/recarea/florida/recarea/?recid=83564",
+    "saved": false,
+    "sourceID": "{66786808-FFAD-4D39-91A7-57F6F7FB57FC}",
+    "details": {
+      "Overview": "WIGGINS DAY USE AREA Fishing, Picnicking 2 acre fishing pond",
+      "Hours": "Day use only: open sunrise to sunset",
+      "Water": "No drinking water is available",
+      "Restrooms": "No restroom available",
+      "Directions": "located on CR 250 approximately 1/2 mile W of intersection with FR 215",
+      "Activities": "CAMPING, TENT | FISHING, FACILITY LAKE | HUNTING",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/recarea/florida/recarea/?recid=83564"
+  },
+  {
+    "id": "31455bd8-7ad5-5132-8f8b-040123ae28fd",
+    "name": "FARLES PRAIRIE HUNT CAMP",
+    "latitude": 29.10338333,
+    "longitude": -81.67431667,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Yes, drinking water is available from a hand pump\nhttps://www.fs.usda.gov/r08/florida/recreation/farles-prairie-recreation-area",
+    "saved": false,
+    "sourceID": "{61C61322-5D44-4A2F-A75E-FEA55A4CFB91}",
+    "details": {
+      "Overview": "FARLES PRAIRIE HUNT CAMP",
+      "Fees": "Day Use:\n$5 per vehicle per day",
+      "Hours": "Day use only: open sunrise to sunset",
+      "Water": "Yes, drinking water is available from a hand pump",
+      "Restrooms": "Vault toilet(s)",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/r08/florida/recreation/farles-prairie-recreation-area"
+  },
+  {
+    "id": "a6e6abbf-73ce-5d61-8520-e746cbf4df7d",
+    "name": "MACK LANDING CAMPGROUND",
+    "latitude": 30.09413951,
+    "longitude": -84.64497898,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Yes, drinking water is available from faucets\nhttps://www.fs.usda.gov/recarea/florida/recarea/?recid=83628",
+    "saved": false,
+    "sourceID": "{4F22C117-38CF-41E4-918E-5B9FE400C9D8}",
+    "details": {
+      "Overview": "premiere campground on the Ochlockonee River, no electric",
+      "Fees": "Overnight Use:\nSingle Site: $3 per vehicle per night",
+      "Hours": "Open 24 hours/day",
+      "Water": "Yes, drinking water is available from faucets",
+      "Restrooms": "Vault toilet(s)",
+      "Directions": "CR 375 10 miles NW of Sopchoppy",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/recarea/florida/recarea/?recid=83628"
+  },
+  {
+    "id": "d0a70abe-b00f-5aef-887b-c370997f50d5",
+    "name": "HOPKINS PRAIRIE",
+    "latitude": 29.27586667,
+    "longitude": -81.69371667,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: No water is available\nhttps://www.fs.usda.gov/r08/florida/recreation/hopkins-prairie-campground",
+    "saved": false,
+    "sourceID": "{663482BA-0891-4477-AE4B-01DA8941CD1A}",
+    "details": {
+      "Overview": "There are only 21 sites at Hopkins Prairie. All are well-shaded in an oak hammock on a peninsula surrounded by the prairie, where cool breezes blow in when there is a little water in the prairie.",
+      "Fees": "Day Use:\nSingle Site: $15 per night",
+      "Hours": "Check in: 2:00 p.m.; Check-out: 12:00 p.m.",
+      "Water": "No water is available",
+      "Restrooms": "Vault toilet(s)",
+      "Directions": "3 miles west SR19 on FSR 50",
+      "Operator": "Concessionaire"
+    },
+    "website": "https://www.fs.usda.gov/r08/florida/recreation/hopkins-prairie-campground"
+  },
+  {
+    "id": "1dd6b8bc-1f6e-5575-b3d0-a136367ccd9c",
+    "name": "BIG SCRUB",
+    "latitude": 29.05073333,
+    "longitude": -81.75606667,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Yes, drinking water is available from faucets\nhttps://www.fs.usda.gov/r08/florida/recreation/big-scrub-campground",
+    "saved": false,
+    "sourceID": "{CF8A13A7-79E0-445F-AF45-FEC4E0DEA3E8}",
+    "details": {
+      "Overview": "Popular with OHV enthusiasts, the 47-site Big Scrub Campground is in the heart of the Big Scrub in the south central portion of the Ocala National Forest. A trailhead provides riders campsite-to-trail access for the Ocala Centennial Trail.",
+      "Fees": "Overnight Use:\nSingle Site: $20 per night",
+      "Hours": "Campground and Trailhead : Trailhead sunrise to sunset. Camping quiet hours 10 p.m. to 6 a.m.",
+      "Water": "Yes, drinking water is available from faucets",
+      "Restrooms": "Flush toilet(s)",
+      "Directions": "From I-75 east, travel on State Route 40 to Forest Road 588. Turn south on FSR 13 and go approximately 8 miles. The campground is on the west side of the road.",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/r08/florida/recreation/big-scrub-campground"
+  },
+  {
+    "id": "c3b9aea2-e3cf-5047-8677-443357e90fb8",
+    "name": "WRIGHT LAKE CAMPGROUND",
+    "latitude": 29.99965565,
+    "longitude": -85.0004784,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Yes, drinking water is available from faucets\nhttps://www.fs.usda.gov/recarea/florida/recarea/?recid=83642",
+    "saved": false,
+    "sourceID": "{D649E999-7FFF-4A4C-9311-25ED50DDFF82}",
+    "details": {
+      "Overview": "18 site campground nestled in a Longleaf Stand, no electric",
+      "Fees": "Overnight Use:\nSingle Site with electric hook-up: $20 per night",
+      "Water": "Yes, drinking water is available from faucets",
+      "Restrooms": "Flush toilet(s)",
+      "Directions": "2 miles south of Sumatra, W on FSR 101",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/recarea/florida/recarea/?recid=83642"
+  },
+  {
+    "id": "85fe9717-f896-5e67-be82-c1e184ad0637",
+    "name": "WOOD LAKE CAMPGROUND",
+    "latitude": 30.02667182,
+    "longitude": -84.56502603,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Yes, drinking water is available from faucets\nhttps://www.fs.usda.gov/recarea/florida/recarea/?recid=83631",
+    "saved": false,
+    "sourceID": "{A8411715-EE27-4E15-AAAB-4184D2A91DFA}",
+    "details": {
+      "Overview": "6 site campground on the lower Ochlockonee",
+      "Fees": "Overnight Use:\nSingle Site: $10 per night",
+      "Hours": "Open 24 hours/day",
+      "Water": "Yes, drinking water is available from faucets",
+      "Restrooms": "Vault toilet(s)",
+      "Directions": "FSR 338 off of Curtis Mills Road",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/recarea/florida/recarea/?recid=83631"
+  },
+  {
+    "id": "8a7e8090-433f-5429-a844-ea4c88766eca",
+    "name": "CAMEL LAKE CAMPGROUND",
+    "latitude": 30.27574153,
+    "longitude": -84.98633641,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Yes, drinking water is available from faucets\nhttps://www.fs.usda.gov/recarea/florida/recarea/?recid=83607",
+    "saved": false,
+    "sourceID": "{31F3612E-C920-4FBA-9F39-88EB6675BC16}",
+    "details": {
+      "Overview": "Apalachicola National Forest premiere campground with lake view, no dump station, some electric.",
+      "Fees": "Overnight Use:\nSingle Site with electric hook-up: $20 per night",
+      "Hours": "Open 24 hours/day",
+      "Water": "Yes, drinking water is available from faucets",
+      "Restrooms": "Flush toilet(s)",
+      "Directions": "12 miles south of Bristol, E on FSR 113",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/recarea/florida/recarea/?recid=83607"
+  },
+  {
+    "id": "af39d521-9352-56b5-ace9-bf7b88e45bb4",
+    "name": "CLAY LAKE HUNT CAMP",
+    "latitude": 29.02246667,
+    "longitude": -81.45655,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{226FBA1F-1EDE-48F1-90C5-3EF37AB5FCDC}",
+    "details": {
+      "Overview": "CLAY LAKE HUNT CAMP (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "095c62eb-65e1-58df-9298-2b7aa6c3105f",
+    "name": "BUCKHORN HUNT CAMP",
+    "latitude": 30.33465772,
+    "longitude": -84.5349589,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{FD9CA379-AB72-41CB-9641-DEBEA9DD75F6}",
+    "details": {
+      "Overview": "BUCKHORN HUNT CAMP (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "404f043e-9512-5bd5-a993-349d9764b840",
+    "name": "HOG PEN LANDING",
+    "latitude": 30.24014,
+    "longitude": -82.4457,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: No water is available\nhttps://www.fs.usda.gov/r08/florida/recreation/hog-pen-landing",
+    "saved": false,
+    "sourceID": "{EFC7A999-DF45-418E-A50C-3EB16261D68E}",
+    "details": {
+      "Overview": "HOG PEN LANDING CAMPGROUND",
+      "Fees": "Overnight Use:\nSingle Site: $10 per night\nAdditional Vehicle Fee: $5 per vehicle per night",
+      "Hours": "Open 24 hours/day",
+      "Water": "No water is available",
+      "Restrooms": "Vault toilet(s)",
+      "Directions": "located on FR 241 approximately 2 miles north of US 90",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/r08/florida/recreation/hog-pen-landing"
+  },
+  {
+    "id": "0e590fbc-3b30-5827-94ca-20138d99846b",
+    "name": "SEVENTEEN MILE",
+    "latitude": 30.33416695,
+    "longitude": -82.37957453,
+    "kind": "Developed",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: No drinking water is available\nhttps://www.fs.usda.gov/recarea/florida/recarea/?recid=83552",
+    "saved": false,
+    "sourceID": "{4D810A35-3EF9-41F7-A390-077E05F53576}",
+    "details": {
+      "Overview": "SEVENTEEN MILE CAMPGROUND",
+      "Fees": "No fees are required for this site",
+      "Hours": "Open 24 hours/day",
+      "Water": "No drinking water is available",
+      "Restrooms": "No restroom available",
+      "Directions": "located on CR 250 approximately 2 miles W of the intersection with CR 229",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/recarea/florida/recarea/?recid=83552"
+  },
+  {
+    "id": "cfd94cd2-96b2-5ee8-842b-62e8c7b8dde8",
+    "name": "LAKE EATON",
+    "latitude": 29.2532333,
+    "longitude": -81.86483333,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not for drinking\nhttps://www.fs.usda.gov/r08/florida/recreation/lake-eaton-campground",
+    "saved": false,
+    "sourceID": "{907F2DB9-6369-4C8E-B841-AD5DDA9E8034}",
+    "details": {
+      "Overview": "A large, shallow lake cradled by the Big Scrub, Lake Eaton offers many distinctive faces. As a seasonal access area, the Lake Eaton Campground has only 14 sites. At the end of the road, the Lake Eaton Boat Launch and Pier offers opportunities for boating and fishing.",
+      "Fees": "Overnight Use:\nSingle Site: $10 per night\nDouble Site: $15 per night",
+      "Hours": "Campground and Day use: Day use sunrise to sunset. Camping quiet hours 10 p.m. to 6 a.m.",
+      "Water": "Not for drinking",
+      "Restrooms": "Vault toilet(s)",
+      "Directions": "From I-75 to Ocala: Drive east on State Route 40 for about 12 miles, then turn north on County Road 314 and proceed for 18 miles. Turn north on State Highway 19 and drive for about 0.5 mile to the recreation area entrance on the right.",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/r08/florida/recreation/lake-eaton-campground"
+  },
+  {
+    "id": "042b6aec-2d05-5808-bca6-e451017ce820",
+    "name": "LAKE DELANCY WEST RECREATION AREA",
+    "latitude": 29.42691667,
+    "longitude": -81.7894,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: No drinking water is available\nhttps://www.fs.usda.gov/r08/florida/recreation/lake-delancy-west-ohv-campground",
+    "saved": false,
+    "sourceID": "{675994BA-D9EE-435B-86CC-071BD44C3908}",
+    "details": {
+      "Overview": "Lake Delancy West is; an OHV recreation area along Lake Delancy that houses; OHV corrals, access to numerous marked OHV trails along the Ocala North OHV Trail System; and camping along the lake.  The recreation area also serves as a trailhead and designated campground along the hiking-only Florida Trail. Camping Tent and small trailer camping is; available at 30 sites within the pine forest along the western shore of Lake Delancy.  All sites are within close proximity to the OHV corral, the; Ocala North OHV Trail System; and the; Florida Trail. Heads up: Bears do frequent this area.  You are required to store your food in a bear-proof container or in your vehicle. Fishing We provide access to the lakeshore marshes for fishing.  Perfect for tossing one on the fire for dinner while camping. Hiking Backpackers use the Lake Delancy West Recreation Area as a designated campground along the; Florida Trail.  The campground is 0. 3 mile from the main trail.  Segments of the Florida Trail run north and south of this point:;North heads from; Lake Delancy to Rodman Reservoir and south runs to Salt Springs. OHV Riding OHV riders are welcome to camp at Lake Delancy, the major entrance point for the; Ocala North OHV Trail System.  A large OHV corral outside of the campground area gives you a place to park your ATV at night. Picnicking Day users can enjoy a picnic with a view of Lake Delancy while sitting under the shade of the longleaf pines.",
+      "Fees": "Overnight Use:\nSingle Site with water hook-up: $10 per night",
+      "Hours": "Check in: 3 p. m. Check out: 11 a. m.",
+      "Restrictions": "OHV riders must remain on trails marked for their use. All Ocala National Forest campgrounds allow pets, but they must be kept on a leash no longer than six feet and are not permitted in designated swimming and picnicking areas. There is a maximum stay limit of 14 consecutive days in a 30-day period.",
+      "Water": "No drinking water is available",
+      "Restrooms": "Vault toilet(s)",
+      "Directions": "4 miles west of SR19, FSR66",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/r08/florida/recreation/lake-delancy-west-ohv-campground"
+  },
+  {
+    "id": "d4fc6505-206b-5518-b63c-4694cf379116",
+    "name": "WHITEHEAD CAMPGROUND & BOAT RAMP",
+    "latitude": 30.16557683,
+    "longitude": -84.675759,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: No drinking water is available\nhttps://www.fs.usda.gov/recarea/florida/recarea/?recid=83630",
+    "saved": false,
+    "sourceID": "{38744D24-49E0-4498-A33E-D014C0EB57B2}",
+    "details": {
+      "Overview": "$3/vehicle",
+      "Fees": "Overnight Use:\nSingle Site: $3 per vehicle per night",
+      "Hours": "Open 24 hours/day",
+      "Water": "No drinking water is available",
+      "Restrooms": "Vault toilet(s)",
+      "Directions": "FH 13 just west of Smith Creek Hwy.",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/recarea/florida/recarea/?recid=83630"
+  },
+  {
+    "id": "c33dd7f1-358d-58b8-8021-c4243c58e594",
+    "name": "SALT SPRINGS",
+    "latitude": 29.3579,
+    "longitude": -81.73256667,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Yes, drinking water is available from faucets\nhttps://www.fs.usda.gov/recarea/florida/recarea/?recid=83581",
+    "saved": false,
+    "sourceID": "{2B61C4F5-9983-4F45-9805-90FDCA67EA47}",
+    "details": {
+      "Overview": "Salt Springs Recreation Area is one the recreational jewels of the Ocala National Forest, with a spectacular natural mineral spring that gives the area its name. Plenty of outdoor activities keep campers and day-use visitors busy, including swimming in the springs, fishing, snorkeling, hiking and boating. Salt Springs is located between the St. Johns and Ocklawaha Rivers, 35 miles east of Ocala, Florida.",
+      "Fees": "Overnight Use:\nSingle Site: $37 per night\nSingle Site with electric hook-up: $69 per night",
+      "Hours": "Check in: 3:00 p.m.; Check-out: 11:00 a.m.; Quiet hours are 10:00 p.m. until 6:00 a.m.",
+      "Water": "Yes, drinking water is available from faucets",
+      "Restrooms": "Flush toilet(s)",
+      "Directions": "Salt Springs is located 35 miles east of Ocala (I-75), 60 miles west of Daytona Beach (I-95) and 95 miles north of Orlando, Florida. From I-75 to Ocala: Drive east on State Route 40 for about 12 miles, then turn north on County Road 314 and proceed for 18 miles. Turn north on State Highway 19 and drive for about 0.5 mile to the recreation area entrance on the right. From I-95 east of Ormond Beach: Take SR 40 west about 40 miles to Highway 19. Turn north on Highway 19 and go about 16 miles to Salt Springs. Continue 0.5 miles to the recreation entrance on the right.",
+      "Operator": "Concessionaire"
+    },
+    "website": "https://www.fs.usda.gov/recarea/florida/recarea/?recid=83581"
+  },
+  {
+    "id": "1a281538-ec0b-5c67-97aa-bfbb3266bff9",
+    "name": "JUNIPER SPRINGS",
+    "latitude": 29.18211667,
+    "longitude": -81.7123,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Yes, drinking water is available from faucets\nhttps://www.fs.usda.gov/recarea/florida/recarea/?recid=83676",
+    "saved": false,
+    "sourceID": "{74ED8038-4C13-4C72-819C-8E04BD6F7F73}",
+    "details": {
+      "Overview": "Juniper Springs Campground is one of the most popular campgrounds in the Ocala National Forest. The location offers deeply shaded sites within walking distance of some of Florida's most beautiful natural springs. The surrounding recreation area has plenty of activities to entertain visitors, including swimming, picnicking, canoeing, snorkeling, hiking, birding and wildlife viewing.",
+      "Fees": "Overnight Use:\nSingle Site: $37 per night\nDay Use:\nGroup Site: $60 per day (up to 24 people)",
+      "Hours": "Day use: Sunrise to Sunset, Camping: check in 2 p.m. checkout 11 a.m.",
+      "Water": "Yes, drinking water is available from faucets",
+      "Restrooms": "Flush toilet(s)",
+      "Directions": "From I-75, take Highway 40 east through Ocala and Silver Springs for approximately 36 miles to the Juniper Springs Recreation Area. From I-95, take the Ocala/Silver Springs Exit (Highway 40) west for approximately 37 miles to the Juniper Springs Recreation Area. From the intersection of Highway 40 and Highway 19, the campground is 4.5 miles west on Highway 40. The entrance is on the north side of Highway 40.",
+      "Operator": "Concessionaire"
+    },
+    "website": "https://www.fs.usda.gov/recarea/florida/recarea/?recid=83676"
+  },
+  {
+    "id": "219ce41b-d3fb-5ff7-ba75-84948c562e2d",
+    "name": "LITTLE LAKE BRYANT",
+    "latitude": 29.1433,
+    "longitude": -81.8984,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{227EA2E6-D86E-4A2E-9907-2AF66A4CA787}",
+    "details": {
+      "Overview": "LITTLE LAKE BRYANT (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "09c019e6-1bfa-5937-a69b-44959e68679b",
+    "name": "BROWN HOUSE HUNT CAMP",
+    "latitude": 30.30319654,
+    "longitude": -84.50968194,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{61E0FC8F-056D-4C0C-A20B-4904FA05D7E5}",
+    "details": {
+      "Overview": "BROWN HOUSE HUNT CAMP (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "e17b8612-861a-5832-a529-685e6e9d208b",
+    "name": "TWIN POLES HUNT CAMP",
+    "latitude": 30.12417437,
+    "longitude": -84.84795196,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{405440EB-EC2A-47F9-A319-698878C1A93C}",
+    "details": {
+      "Overview": "TWIN POLES HUNT CAMP (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "db4289d0-9415-59f2-863f-91e1c9cfaa0e",
+    "name": "BIG BASS",
+    "latitude": 28.98515,
+    "longitude": -81.7841,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Yes, drinking water is available from faucets\nhttps://www.fs.usda.gov/r08/florida/recreation/big-bass-campground",
+    "saved": false,
+    "sourceID": "{4EA9E987-95FF-4FD4-AA00-03B0648415B7}",
+    "details": {
+      "Overview": "Spend your next short- or long-term camping trip at Big Bass. With the occasional black bear sighting, this the perfect location to escape the hustle of the city and get back to nature. We offer both tent and RV camping on the south edge of the Ocala National Forest, not far from the Ocklawaha River.",
+      "Fees": "Overnight Use:\nSingle Site: $15 per night\nDump Station: $5 per use for non-registered users",
+      "Hours": "Open 24 hours/day",
+      "Water": "Yes, drinking water is available from faucets",
+      "Restrooms": "Vault toilet(s)",
+      "Directions": "1/4 north of HWY 42",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/r08/florida/recreation/big-bass-campground"
+  },
+  {
+    "id": "fbaa7da4-c258-596e-aa51-fe8a59ba70a9",
+    "name": "LAKE DORR CG",
+    "latitude": 29.01254227,
+    "longitude": -81.63996539,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Yes, drinking water is available from faucets\nhttps://www.fs.usda.gov/r08/florida/recreation/lake-dorr-recreation-area",
+    "saved": false,
+    "sourceID": "{ECD75A73-8345-4A42-8346-4421F4EC0F9B}",
+    "details": {
+      "Overview": "A massive patch of blue in a sea of green - that's Lake Dorr, one of the prettiest big lakes in the Ocala National Forest. Experience outdoor recreation at either the Lake Dorr Recreation Area - campground or day use. Along the northwest shore of the lake, the recreation area is set under the deep shade of an oak hammock. Offering RV camping, we also have a boat ramp and picnic area overlooking the view.",
+      "Fees": "Overnight Use:\nSingle Site: $20 per night\nCabin: $290 per night",
+      "Hours": "Campground and Day use: Day use sunrise to sunset. Camping quiet hours 10 p.m. to 6 a.m.",
+      "Water": "Yes, drinking water is available from faucets",
+      "Restrooms": "Flush toilet(s)",
+      "Directions": "3 miles of north intersection CR42 and US19",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/r08/florida/recreation/lake-dorr-recreation-area"
+  },
+  {
+    "id": "a2fa3389-a54d-536c-b42d-d1e7f1bd6ec8",
+    "name": "A.T. BLUE MOUNTAIN SHELTER",
+    "latitude": 34.81713,
+    "longitude": -83.76678,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{F2DFDBDD-B764-4798-9A4B-1218367A43B3}",
+    "details": {
+      "Overview": "A.T. BLUE MOUNTAIN SHELTER (Camping Area)",
+      "Fees": "No fees are required for this site"
+    },
+    "website": null
+  },
+  {
+    "id": "e5245474-5d41-5397-89b5-f0b35d4c3abe",
+    "name": "POULUOS LOOP",
+    "latitude": 34.74915359,
+    "longitude": -81.45373874,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{742F6776-054A-4A79-9546-252B0B291B5F}",
+    "details": {
+      "Overview": "CLOSED",
+      "Hours": "CLOSED"
+    },
+    "website": null
+  },
+  {
+    "id": "c7c4ee68-553b-5d0d-9b81-52debb9b9bde",
+    "name": "CHERRY HILL",
+    "latitude": 34.94219899,
+    "longitude": -83.08793136,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Yes, drinking water is available from faucets\nhttps://www.fs.usda.gov/r08/francismarionsumter/recreation/cherry-hill-recreation-area",
+    "saved": false,
+    "sourceID": "{6C9F7ED6-AC6B-4E05-8DD2-29E4A27AD50A}",
+    "details": {
+      "Overview": "Cherry Hill is near the Chattooga Wild and Scenic River and many miles of hiking trails. Site amenities include centrally-located drinking water, cooking grills, tables and lantern posts as well as a restroom with flush toilets and hot showers.",
+      "Fees": "Overnight Use:\nSingle Site: $15 per night",
+      "Hours": "Check in: 4:00 p.m.; Check-out: 2:00 p.m.; Quiet hours are 10:00 p.m. until 6:00 a.m.",
+      "Water": "Yes, drinking water is available from faucets",
+      "Restrooms": "Flush toilet(s)",
+      "Directions": "From Walhalla, SC, drive north on Highway 28 for eight miles, then veer right to continue on Highway 107 for nine miles.  Cherry Hill is on the right.",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/r08/francismarionsumter/recreation/cherry-hill-recreation-area"
+  },
+  {
+    "id": "7149f4ac-8d74-5173-b86c-fdecc3938874",
+    "name": "LAUREL TRAIL SHELTER SITE",
+    "latitude": 33.761581,
+    "longitude": -85.579656,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{16E42CB1-9952-468B-AC4F-E5C8E1F7BFE7}",
+    "details": {
+      "Overview": "LAUREL TRAIL SHELTER SITE (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "7531cdce-c4b3-5d3e-9c3b-466e13e950a2",
+    "name": "CHOCCOLOCCO TRAIL SHELTER SITE",
+    "latitude": 33.90452,
+    "longitude": -85.499331,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{9735B8AF-E2C9-43CC-97B7-A36B4A94378B}",
+    "details": {
+      "Overview": "CHOCCOLOCCO TRAIL SHELTER SITE (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "502c9b40-ba3b-5031-ad33-15c12d8166e8",
+    "name": "NORTH DUGGER TRAIL SHELTER SITE",
+    "latitude": 33.870278,
+    "longitude": -85.499331,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{5772CA2A-016B-41CB-B133-44911D0E4615}",
+    "details": {
+      "Overview": "NORTH DUGGER TRAIL SHELTER SITE (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "98adf0f1-0e38-5d2e-ac7a-7c163ec93add",
+    "name": "LOWER SHOALS TRAIL SHELTER SITE",
+    "latitude": 33.687131,
+    "longitude": -85.622083,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{FA07B7D2-4EDD-4F19-9A08-6E4BB4A5973B}",
+    "details": {
+      "Overview": "LOWER SHOALS TRAIL SHELTER SITE (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "6b7f4ccd-9dc9-59d3-a1cc-d563a7bfd6dc",
+    "name": "BIG OAK  HUNTER CAMP",
+    "latitude": 33.72139,
+    "longitude": -85.560097,
+    "kind": "Developed",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: No water is available\nhttps://www.fs.usda.gov/r08/alabama/recreation/big-oak-physically-disabled-hunting-camp",
+    "saved": false,
+    "sourceID": "{45B1921F-7DB6-46FB-BA3E-0C4048060839}",
+    "details": {
+      "Overview": "Big Oak Hunter Camp is our only physically disabled hunting area in the Talladega National Forest. This camp is a 1700 acre hunting unit for physically disabled hunters possessing the required State permits in Choccolocco Wildlife Management Area. Big Oak Hunter Camp also has sanitary facilities.",
+      "Fees": "No fees are required for this site",
+      "Hours": "Check in: 2:00 p.m.; Check-out: 12:00 p.m.; Quiet hours are 10:00 p.m. until 6:00 a.m.",
+      "Water": "No water is available",
+      "Restrooms": "Vault toilet(s)",
+      "Directions": "Travel HWY 78 east from Heflin to County RD 66, travel 1.5 miles, turn onto Forest Service road 548, travel appropriately 1.75 miles to campground entrance",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/r08/alabama/recreation/big-oak-physically-disabled-hunting-camp"
+  },
+  {
+    "id": "25748163-ad0e-5c6d-a4e5-8851fc1d23dd",
+    "name": "ROCK CREEK DISPERSED AREA",
+    "latitude": 34.72138889,
+    "longitude": -84.13305556,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{BBB8CFDA-A373-4730-9D4D-C10EAC3C66EF}",
+    "details": {
+      "Overview": "ROCK CREEK DISPERSED AREA (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "f386f56e-b6ef-5ebf-b683-33579a1485e5",
+    "name": "OAKEY TRAIL SHELTER SITE",
+    "latitude": 33.904542,
+    "longitude": -85.499331,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{0E254AF8-CBA5-4DFB-B870-2DC4BDDBF4CE}",
+    "details": {
+      "Overview": "OAKEY TRAIL SHELTER SITE (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "70de4d9d-8504-51f5-8082-4456e3272b7d",
+    "name": "DESOTO FALLS RECREATION AREA",
+    "latitude": 34.70555556,
+    "longitude": -83.91777778,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\nhttps://www.fs.usda.gov/r08/chattahoochee-oconee/recreation/desoto-falls-recreation-area",
+    "saved": false,
+    "sourceID": "{C0495C8E-ADC2-41E0-8728-211432806F52}",
+    "details": {
+      "Overview": "DESOTO FALLS REC. AREA (Campground)",
+      "Fees": "Overnight Use:\nPeak Season (April 01 - October 31):\nSingle Site: $20 per night peak season\nDouble Site: $40 per night peak season\nNon-Peak Season (November 01 - December 31):\nSingle Site: $10 per night non-peak season\nDouble Site: $20 per night non-peak season"
+    },
+    "website": "https://www.fs.usda.gov/r08/chattahoochee-oconee/recreation/desoto-falls-recreation-area"
+  },
+  {
+    "id": "548d9689-899d-5a7d-97e8-ae7be0752df2",
+    "name": "DOCKERY LAKE RECREATION AREA",
+    "latitude": 34.67416667,
+    "longitude": -83.97527778,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Yes, drinking water is available from faucets\nhttps://www.fs.usda.gov/recarea/conf/recarea/?recid=10545",
+    "saved": false,
+    "sourceID": "{3BCABDCB-8924-4E2B-BB98-D24DD3EEF9BE}",
+    "details": {
+      "Overview": "Overlooking Dockery Lake and nestled deep within the mountains 12 miles north of Dahlonega, GA.  Dockery Lake Recreation Area offers camping, picnicking and fishing for all ages. The Dockery Lake Campground is small and located right along the banks of Dockery Lake.",
+      "Fees": "Overnight Use:\n     Peak Season:\n\tSingle Site: $8/night.\n     Non-Peak:\n\tSingle Site: $4/night.\nInteragency Senior/Access Recreation Passes provide a 50% discount to Single Campsites ONLY.\n*The discount applies only to the fee for the campsite physically occupied by the pass holder, not to any additional fee or campsite(s) occupied by members of the pass holder's party.*\n\thttps://store.usgs.gov/recreational-passes",
+      "Hours": "Open 24 hours/day",
+      "Water": "Yes, drinking water is available from faucets",
+      "Restrooms": "Flush toilet(s)",
+      "Directions": "From Dahlonega, GA take GA Highway 60 north approximately 13 miles to Forest Service Road 654 on the right. Turn right, go 1.0 mile to campground.",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/recarea/conf/recarea/?recid=10545"
+  },
+  {
+    "id": "4ce61740-0fab-5a53-84bc-a580a28d082c",
+    "name": "NIMBLEWILL DISPERSED AREA",
+    "latitude": 34.58388889,
+    "longitude": -84.18444444,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{24B7ECAD-15CA-4150-82C6-DFF9C6BE5872}",
+    "details": {
+      "Overview": "NIMBLEWILL DISPERSED AREA (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "f0239e62-9fc2-5382-81b4-d570dcc0d8c6",
+    "name": "BLUE VALLEY CAMP",
+    "latitude": 35.01135497,
+    "longitude": -83.23019341,
+    "kind": "Developed",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\nhttps://www.fs.usda.gov/r08/northcarolina/recreation/blue-valley-dispersed-camping",
+    "saved": false,
+    "sourceID": "{35E3286C-206B-43DC-AB47-7E34794FB99A}",
+    "details": {
+      "Overview": "BLUE VALLEY CAMP (Campground)",
+      "Fees": "No fees are required for this site"
+    },
+    "website": "https://www.fs.usda.gov/r08/northcarolina/recreation/blue-valley-dispersed-camping"
+  },
+  {
+    "id": "955fff19-edc6-54b0-89c7-267d3328f681",
+    "name": "ANDREW'S COVE",
+    "latitude": 34.77777778,
+    "longitude": -83.73666667,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{9F41CBA6-CD33-40E7-B7AF-CE59236CE588}",
+    "details": {
+      "Overview": "ANDREW'S COVE (Campground)",
+      "Fees": "Overnight Use:\nSingle Site: $12 per night\nDouble Site: $18 per night"
+    },
+    "website": null
+  },
+  {
+    "id": "439415d1-bc18-5e15-8a5e-8ff5bace564b",
+    "name": "TOCCOA RIVER -SANDY BOTTOMS CAMPGROUND",
+    "latitude": 34.78944444,
+    "longitude": -84.24194444,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{01701E07-8D08-40C7-B0C9-A803A3C3DEFB}",
+    "details": {
+      "Overview": "SANDY BOTTOMS - TOCCOA RIVER CAMPGROUND (Campground)",
+      "Fees": "Overnight Use:\nSingle Site: $16 per night"
+    },
+    "website": null
+  },
+  {
+    "id": "6baf3eab-14e8-538b-8436-eb3cecd3fe2f",
+    "name": "A.T. PLUM ORCHARD SHELTER",
+    "latitude": 34.94583,
+    "longitude": -83.5883,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: No water is available\nhttps://www.fs.usda.gov/recarea/conf/recarea/?recid=62815",
+    "saved": false,
+    "sourceID": "{22B94EDB-E3F1-42EC-A740-8B8E1CD67EEA}",
+    "details": {
+      "Overview": "Wooden Shelter approximately 4 miles from parking at Dick's Creek Gap",
+      "Fees": "No fees are required for this site",
+      "Hours": "Open 24 hours/day",
+      "Water": "No water is available",
+      "Restrooms": "No restroom available",
+      "Directions": "Take Hwy 76 west out of Clayton for 8 miles to Dick's Creek Gap parking on the right.",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/recarea/conf/recarea/?recid=62815"
+  },
+  {
+    "id": "7602ae45-453e-5b33-a4a9-b22a90a16607",
+    "name": "CONASAUGA RIVER CAMPGROUND",
+    "latitude": 34.9899,
+    "longitude": -84.6356,
+    "kind": "Developed",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{A6399575-542C-4225-9E47-716A97965FD5}",
+    "details": {
+      "Overview": "CONASAUGA RIVER CAMPGROUND (Campground)"
+    },
+    "website": null
+  },
+  {
+    "id": "b89dae27-8da3-529d-a3c7-db7792fbeee0",
+    "name": "MONTGOMERY CREEK DISPERSED AREA",
+    "latitude": 34.62888889,
+    "longitude": -84.13416667,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{913F61E0-732E-4B63-BB55-CCF398B7167D}",
+    "details": {
+      "Overview": "MONTGOMERY CREEK (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "13e229cf-daf5-510c-9aeb-9a1385fa6cc3",
+    "name": "WILDCAT CAMPGROUND #2",
+    "latitude": 34.83222222,
+    "longitude": -83.62611111,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{EC8D186C-A842-4280-810F-9437D1971F09}",
+    "details": {
+      "Overview": "WILDCAT CAMPGROUND #2 (Campground)",
+      "Fees": "Overnight Use:\nSingle Site: $10 per night"
+    },
+    "website": null
+  },
+  {
+    "id": "f9c6ffd9-c656-53ff-b886-59b7e41da2b4",
+    "name": "PADENA DISPERSED AREA",
+    "latitude": 34.85924,
+    "longitude": -84.2319,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{9C4A58E9-DF7B-4C66-B94C-9EF7ACD7463D}",
+    "details": {
+      "Overview": "PADENA DISPERSED AREA (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "3c173a51-18de-5bd3-89c2-2562e4a2fcfa",
+    "name": "LAKE RABUN BEACH RECREATION AREA CAMPGROUND",
+    "latitude": 34.7575,
+    "longitude": -83.47666667,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{AF0EB1E6-15FC-4EA2-82BC-8FA654221916}",
+    "details": {
+      "Overview": "Cradled in the hills of the North Georgia Mountains overlooking beautiful Lake Rabun, this developed recreation area offers camping and hiking. Across the road, the lake offers plenty of water activities like swimming, boating, fishing, and ample opportunities to absorb the peaceful lake scenery",
+      "Fees": "Overnight Use:\nSingle Site: $26 per night\nSingle Site with electric hook-up: $39 per night\nGroup Site: $80 per night"
+    },
+    "website": null
+  },
+  {
+    "id": "08fc3326-d6a1-5b82-b463-406ef23db320",
+    "name": "BEAR CREEK DISPERSED CAMPING AREA",
+    "latitude": 34.81472222,
+    "longitude": -84.56111111,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{64A32AA3-99A6-40A0-AFA2-8202ED1909AE}",
+    "details": {
+      "Overview": "BEAR CREEK DISPERSED CAMPING AREA (Camping Area)",
+      "Fees": "No fees are required for this site"
+    },
+    "website": null
+  },
+  {
+    "id": "e6fce16a-409d-579e-a886-26dd3b3bcb0f",
+    "name": "SANDY BOTTOMS RECREATION  AREA (CAMPGROUND)",
+    "latitude": 34.96111111,
+    "longitude": -83.5575,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{ED2CB259-675B-4338-BFAC-8FA3CC413ED6}",
+    "details": {
+      "Overview": "SANDY BOTTOMS REC. AREA (Campground)",
+      "Fees": "Overnight Use:\nSingle Site: $15 per night"
+    },
+    "website": null
+  },
+  {
+    "id": "040d65b5-677b-5a8a-884f-a4e1580e72ac",
+    "name": "LONG BOTTOM FORD",
+    "latitude": 34.89833333,
+    "longitude": -83.18666667,
+    "kind": "Developed",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Water can be treated or filtered from nearby water sources\nhttps://www.fs.usda.gov/r08/francismarionsumter/recreation/long-bottom-ford",
+    "saved": false,
+    "sourceID": "{7092F98D-DF18-4000-B2DC-299B30CB174D}",
+    "details": {
+      "Overview": "Also commonly referred to as \"Low Water Bridge Campground\", this quiet primitive campground is located on the banks of the Chattooga River with fishing, boating, and tubing opportunities nearby. It is open year-round with no charge and site amenities include trash cans, fire rings, and a vault toilet.",
+      "Fees": "No fees are required for this site",
+      "Hours": "Open 24 hours/day",
+      "Water": "Water can be treated or filtered from nearby water sources",
+      "Restrooms": "Vault toilet(s)",
+      "Directions": "From Walhalla, SC, drive north on State Hwy 28 for 15 miles, then turn left on Low Water Bridge Rd.  The campsites are located along the road opposite the Chattooga River.",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/r08/francismarionsumter/recreation/long-bottom-ford"
+  },
+  {
+    "id": "b3bf424e-6306-5252-9c60-ec2ed17493b3",
+    "name": "THUNDER ROCK CG",
+    "latitude": 35.0761,
+    "longitude": -84.4856,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\nhttps://www.fs.usda.gov/r08/cherokee/recreation/thunder-rock-campground",
+    "saved": false,
+    "sourceID": "{89D1A3E4-7455-4817-969C-73021F3F89AE}",
+    "details": {
+      "Overview": "THUNDER ROCK CG (Campground)",
+      "Fees": "Overnight Use:\nSingle Site: $12 per night\nSingle Site with electric hook-up: $20 per night\nGroup Site: $15 per night (up to 10 people)"
+    },
+    "website": "https://www.fs.usda.gov/r08/cherokee/recreation/thunder-rock-campground"
+  },
+  {
+    "id": "fb65484f-e8e5-52b5-b463-8d0d8342bf36",
+    "name": "A.T. BLACK MOUNTAIN GAP SHELTER",
+    "latitude": 34.61753,
+    "longitude": -84.19879,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{0F72F394-1FA2-41D0-82FD-DFF703140525}",
+    "details": {
+      "Overview": "A.T. BLACK MOUNTAIN GAP SHELTER (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "0827553d-3b15-526d-86fd-0ef9e588bc19",
+    "name": "BURRELLS FORD",
+    "latitude": 34.96900499,
+    "longitude": -83.11813303,
+    "kind": "Developed",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Water can be treated or filtered from nearby water sources\nhttps://www.fs.usda.gov/r08/francismarionsumter/recreation/burrells-ford-campground",
+    "saved": false,
+    "sourceID": "{5EE3C6BB-0B48-4546-96F9-0BEC3D61344C}",
+    "details": {
+      "Overview": "Burrells Ford Campground is located on the Chattooga Wild and Scenic River near many miles of hiking trails and is open year-round with no charge. The campground is a 0.25 mile walk from the parking lot. A vault toilet, picnic tables, and food storage lockers are available.",
+      "Fees": "No fees are required for this site",
+      "Hours": "Open 24 hours/day",
+      "Water": "Water can be treated or filtered from nearby water sources",
+      "Restrooms": "Vault toilet(s)",
+      "Directions": "From Walhalla, SC, drive north on State Hwy 28 for 8 miles, then veer right to continue on State Hwy 107 for ten miles.  Turn left on Burrells Ford Road and drive three miles downhill (road will turn to gravel).  Parking for the campground will be on the left, and the campground is a quarter-mile walk down the gated access road.",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/r08/francismarionsumter/recreation/burrells-ford-campground"
+  },
+  {
+    "id": "93bf07e4-1e44-537d-a527-d2f70c266a97",
+    "name": "COLEMAN LAKE RECREATION AREA",
+    "latitude": 33.78490987,
+    "longitude": -85.55892072,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Yes, drinking water is available from faucets\nhttps://www.fs.usda.gov/r08/alabama/recreation/coleman-lake-recreation-area",
+    "saved": false,
+    "sourceID": "{15086073-C609-46C7-9627-FA1D91A613AF}",
+    "details": {
+      "Overview": "The newly renovated Coleman Lake Recreation Area is peacefully nestled into the Talladega mountains. For recreationists who want to get away from the crowds, but want a few modern conveniences, Coleman Lake Recreation Area is your place to be. There are 39 campsites with water and electrical hookups, bathhouses, 29 picnicking units,  a 21-acre lake and access to the Pinhoti Trail. Two new comfort stations and seven camping sites are fully accessible for the physically challenged.  Most sites will accommodate recreational vehicles up to 35 feet in length. A picnic shelter that seats 40 is available on a first come, first serve basis, or it can be reserved basis.",
+      "Fees": "Overnight Use:\nSingle Site: $16 per night",
+      "Hours": "Check in: 2:00 p.m.; Check-out: 12:00 p.m.; Quiet hours are 10:00 p.m. until 6:00 a.m.",
+      "Water": "Yes, drinking water is available from faucets",
+      "Restrooms": "Flush toilet(s)",
+      "Directions": "Travel HWY 78 east from Heflin approximately 8 miles; turn onto County Road 61, travel 8.7 miles, turn onto FS road 500, travel 2 miles to campground",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/r08/alabama/recreation/coleman-lake-recreation-area"
+  },
+  {
+    "id": "54a308d6-8d8b-5c40-bb49-a30b840eac98",
+    "name": "SYLCO CAMPGROUND",
+    "latitude": 35.0281,
+    "longitude": -84.6024,
+    "kind": "Developed",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{5F7365AE-F15F-4CEE-8B7F-9A76D756A10F}",
+    "details": {
+      "Overview": "SYLCO CAMPGROUND"
+    },
+    "website": null
+  },
+  {
+    "id": "15e724d3-d36c-5a97-bb19-107e34c4d6cf",
+    "name": "A.T. DEEP GAP SHELTER",
+    "latitude": 34.88237,
+    "longitude": -83.64601,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{47EAC549-8E17-46BB-B09F-D7A603186931}",
+    "details": {
+      "Overview": "A.T. DEEP GAP SHELTER (Camping Area)",
+      "Fees": "No fees are required for this site"
+    },
+    "website": null
+  },
+  {
+    "id": "27a41425-25f9-538e-be9a-9c3dc32be6e1",
+    "name": "HERBERT",
+    "latitude": 34.57306742,
+    "longitude": -81.45971149,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{3551913E-21C5-48AB-8671-8D6A71E3A02B}",
+    "details": {
+      "Overview": "CLOSED",
+      "Hours": "CLOSED"
+    },
+    "website": null
+  },
+  {
+    "id": "c5b84031-3987-5a0b-a3ca-0bd77c24c456",
+    "name": "TATE BRANCH CAMPGROUND",
+    "latitude": 34.95444444,
+    "longitude": -83.5525,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Yes, drinking water is available from a hand pump\nhttps://www.fs.usda.gov/recarea/conf/recarea/?recid=10500",
+    "saved": false,
+    "sourceID": "{DC67D3B9-6D10-4B61-A54B-9A27D6041163}",
+    "details": {
+      "Overview": "This much admired 17-site developed campground is located at the junction of Tallulah River and Tate Branch in the North Georgia mountains. Whether traveling to the forest to camp, fish, hike, or just breathe clean mountain air, this remote location offers visitors a chance to escape from the hustle and bustle of everyday living and unwind. In addition, the site has 4 walk-in tent sites which allow campers and hikers to take full advantage of the area's rustic character.",
+      "Fees": "Overnight Use:\nSingle Site: $15 per night",
+      "Hours": "Open 24 hours/day",
+      "Water": "Yes, drinking water is available from a hand pump",
+      "Restrooms": "Vault toilet(s)",
+      "Directions": "Take U.S. 76 west from Clayton for 8 miles; turn right (north) on Persimmon Road for 4.2 miles; turn left (northwest) on Forest Service Road 70 for 4 miles.",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/recarea/conf/recarea/?recid=10500"
+  },
+  {
+    "id": "728341b1-f7e8-5299-b080-e23bb59269b9",
+    "name": "GRAPEVINE",
+    "latitude": 34.822994,
+    "longitude": -83.180484,
+    "kind": "Developed",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Water can be treated or filtered from nearby water sources\nhttps://www.fs.usda.gov/r08/francismarionsumter/recreation/grapevine",
+    "saved": false,
+    "sourceID": "{C91E800B-E9A7-4432-8C1A-F9B7A9FA308C}",
+    "details": {
+      "Overview": "Grapevine Campground is located along the banks of the Chauga River, one of the popular fishing streams on the district.  It is open year round with no charge and site amenities include fire rings, lantern posts, and a vault toilet.",
+      "Fees": "No fees are required for this site",
+      "Hours": "Open 24 hours/day",
+      "Water": "Water can be treated or filtered from nearby water sources",
+      "Restrooms": "Vault toilet(s)",
+      "Directions": "Located at the end of Grapevine Branch Rd/Forest Service Rd 764 after turning off Chattooga Ridge Road, approximately 1.5 miles south of the four-way intersection with Whetstone Road.",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/r08/francismarionsumter/recreation/grapevine"
+  },
+  {
+    "id": "0e51f36b-c30f-5d3a-b9f9-fc836fb96530",
+    "name": "MORGANTON POINT RECREATION AREA",
+    "latitude": 34.86888889,
+    "longitude": -84.24416667,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{B22DB442-D8F3-4CE2-A87C-BA516DDE2BD6}",
+    "details": {
+      "Overview": "MORGANTON POINT CAMPGROUND (Campground)",
+      "Fees": "Overnight Use:\nSingle Site: $24 per night\nSingle Site with electric hook-up: $31 per night\nSingle Site with electric and water hook--ups: $36 per night\nDouble Site with electric and water hook-ups: $48 per night"
+    },
+    "website": null
+  },
+  {
+    "id": "b9f49c4f-3148-521c-9464-d06e60b350aa",
+    "name": "DICKS CREEK DISPERSED AREA",
+    "latitude": 34.68138889,
+    "longitude": -83.93833333,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{56F9CCC8-9D7F-4B76-B9F4-382ED863B17B}",
+    "details": {
+      "Overview": "DICKS CREEK DISPERSED AREA (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "abd6a94c-0437-52cd-93b7-23b82d6caf08",
+    "name": "SEDALIA CAMPGROUND",
+    "latitude": 34.63217431,
+    "longitude": -81.73717406,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Yes, drinking water is available from faucets\nhttps://www.fs.usda.gov/r08/francismarionsumter/recreation/sedalia-campground",
+    "saved": false,
+    "sourceID": "{60CFA087-9DB1-4F4F-AE26-931F359F147F}",
+    "details": {
+      "Overview": "Sedalia Seasonal Camp is part of the Enoree Ranger District of the Francis Marion & Sumter National Forests, managed by the U.S. Department of Agriculture's Forest Service. This camp offers a rustic setting ideal for camping, canoeing, or hiking  Palmetto Trail.  The front campground is open year round.  The back loop is open seasonally, only April, then again September through December. There is a 2 week stay limit throughout the entire campground, year-round.  The surrounding forest environment sustains abundant wildlife populations, resulting in some of the most desirable hunting.\n There are supply stores in the vicinity, on SC 72 and SC 215.\n There are other recreation opportunities in the area.  Fishing is popular at the Johns Creek Lakes complex.  You can hike south from this camp for 38 miles of the Enoree Passage of the Palmetto Trail.  Or down in Newberry County, there is a Enoree OHV Trail which allows riders of 50\" or smaller ATV's and motorbikes to ride well maintained trails.",
+      "Fees": "Overnight Use:\nSingle Site: $5 per night\nGroup Site: $10 per night",
+      "Hours": "Check in: 2:00 p.m.; Check-out: 12:00 p.m.; Quiet hours are 10:00 p.m. until 6:00 a.m.",
+      "Water": "Yes, drinking water is available from faucets",
+      "Restrooms": "Vault toilet(s)",
+      "Directions": "At intersection of Highway 49 and 176, drive west on Hwy. 49, 8 miles. Turn left, south onto 44-481, Bombing Range Road, and drive 1.9 miles. Sedalia Campground entrance is on the left side of the road.",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/r08/francismarionsumter/recreation/sedalia-campground"
+  },
+  {
+    "id": "ad642101-4528-5e7a-bf49-4a1cf9e38eb7",
+    "name": "A.T. WHITLEY GAP SHELTER",
+    "latitude": 34.71238,
+    "longitude": -83.8338,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: No water is available\nhttps://www.fs.usda.gov/recarea/conf/recarea/?recid=62815",
+    "saved": false,
+    "sourceID": "{26680292-359D-4703-B740-365E61177AA4}",
+    "details": {
+      "Overview": "Wooden Shelter approximately 1 mile from parking lot",
+      "Fees": "No fees are required for this site",
+      "Hours": "Open 24 hours/day",
+      "Water": "No water is available",
+      "Restrooms": "No restroom available",
+      "Directions": "From Helen, take Hwy 75 north to 17A, turn left, stay on this for 3 miles, turn right onto Richard Russell Scenic Highway, travel 8 miles to Hog Pen Gap, follow the AT southbound for quarter mile, follow signs to shelter.",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/recarea/conf/recarea/?recid=62815"
+  },
+  {
+    "id": "6fc18b74-10a4-5779-a188-2c01d47663c9",
+    "name": "JONES CREEK DISPERSED AREA",
+    "latitude": 34.60777778,
+    "longitude": -84.155,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{C24FF684-7C97-4CAA-B517-0FAB6A6C9BDB}",
+    "details": {
+      "Overview": "JONES CREEK DISPERSED AREA (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "d582ac37-7f56-5d35-accc-8c107172ed1f",
+    "name": "OCONEE RIVER REC. AREA",
+    "latitude": 33.72083333,
+    "longitude": -83.29138889,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{8F06A6B4-0406-49D4-9AEB-549F2BF1CCEC}",
+    "details": {
+      "Overview": "OCONEE RIVER REC. AREA (Campground)",
+      "Fees": "Overnight Use:\nSingle Site: $5 per night"
+    },
+    "website": null
+  },
+  {
+    "id": "99447ba7-c908-5b66-b190-31640d9cac80",
+    "name": "LAKE CHATUGE RECREATION AREA",
+    "latitude": 34.95472222,
+    "longitude": -83.77944444,
+    "kind": "Developed",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{18E98831-2628-4E08-BAC7-BA002DC9BEF1}",
+    "details": {
+      "Overview": "LAKE CHATUGE (Campground)",
+      "Fees": "No fees are required for this site"
+    },
+    "website": null
+  },
+  {
+    "id": "a418b1a7-b9d4-577a-906c-b9f6f7ed6669",
+    "name": "A.T. TRAY MOUNTAIN SHELTER",
+    "latitude": 34.80397,
+    "longitude": -83.67688,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{39BA7D66-B560-4BF4-BB8E-1F02304F37FE}",
+    "details": {
+      "Overview": "A.T. TRAY MOUNTAIN SHELTER (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "621a914e-4664-5348-a94d-80c4382bc06f",
+    "name": "STANDING INDIAN CAMPGROUND",
+    "latitude": 35.073428,
+    "longitude": -83.530105,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\nhttps://www.fs.usda.gov/r08/northcarolina/recreation/standing-indian-campground",
+    "saved": false,
+    "sourceID": "{566E72B3-A2A4-42BF-93D7-A6EBFDA23329}",
+    "details": {
+      "Overview": "STANDING INDIAN CAMPGROUND (Campground)",
+      "Fees": "Overnight Use:\nSingle Site: $20 per night\nDouble Site: $40 per night"
+    },
+    "website": "https://www.fs.usda.gov/r08/northcarolina/recreation/standing-indian-campground"
+  },
+  {
+    "id": "426b614c-3b88-5bb5-8f55-cb4af5aeedfd",
+    "name": "LOW GAP CAMPGROUND",
+    "latitude": 34.75111111,
+    "longitude": -83.78333333,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{7E47B782-6FBA-4D47-8254-0DFD64591313}",
+    "details": {
+      "Overview": "LOW GAP CAMPGROUND (Campground)",
+      "Fees": "Overnight Use:\nSingle Site: $12 per night"
+    },
+    "website": null
+  },
+  {
+    "id": "67c16ee9-073f-57b8-a48d-8d8e1b3fbaaa",
+    "name": "A.T. GOOCH MOUNTAIN SHELTER",
+    "latitude": 34.65553,
+    "longitude": -84.0503,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{0395E591-CD66-433C-99B4-D44F540F7B8B}",
+    "details": {
+      "Overview": "A.T. GOOCH MOUNTAIN SHELTER (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "dddba582-8b26-54ad-949c-9364fd3ae017",
+    "name": "A.T. WOODS HOLE SHELTER",
+    "latitude": 34.73712,
+    "longitude": -83.95503,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{7D5FD52B-0FD0-4EE8-89FA-EA3CDB4B3CE2}",
+    "details": {
+      "Overview": "A.T. WOODS HOLE SHELTER (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "cc74e170-2de7-5ef4-8596-897e1525e68d",
+    "name": "A.T. MUSKRAT CREEK SHELTER",
+    "latitude": 35.02069433,
+    "longitude": -83.58134041,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: No water is available\n",
+    "saved": false,
+    "sourceID": "{38393FB1-7EF8-4510-9151-ADA78870863E}",
+    "details": {
+      "Overview": "Shelter on the Appalachian Trail",
+      "Fees": "No fees are required for this site",
+      "Hours": "Open 24 hours/day",
+      "Water": "No water is available",
+      "Restrooms": "No restroom available",
+      "Directions": "n/a",
+      "Operator": "US Forest Service"
+    },
+    "website": null
+  },
+  {
+    "id": "7514bc63-db8a-50c2-bbff-dfb7bdcb28d9",
+    "name": "POCKET RECREATIONAL AREA - CAMPGROUND",
+    "latitude": 34.58583333,
+    "longitude": -85.0825,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{D7660E9F-A7BB-45FE-9F73-B6666810DE82}",
+    "details": {
+      "Overview": "POCKET RECREATIONAL AREA (Campground)",
+      "Fees": "Overnight Use:\nSingle Site: $15 per night"
+    },
+    "website": null
+  },
+  {
+    "id": "ba99cde5-5921-53d4-b82b-bfcb0a3a6b06",
+    "name": "A.T. ROCK GAP SHELTER",
+    "latitude": 35.091565,
+    "longitude": -83.522989,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{D8F209C7-30B7-4261-AF87-95EC2F908153}",
+    "details": {
+      "Overview": "A.T. ROCK GAP SHELTER (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "6828da85-b890-5536-95d1-5c8d1cdcc7df",
+    "name": "HICKEY GAP",
+    "latitude": 34.89361111,
+    "longitude": -84.67166667,
+    "kind": "Developed",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{D2952089-79AC-4E84-A2A5-F750A3810A45}",
+    "details": {
+      "Overview": "HICKEY GAP (Campground)",
+      "Fees": "No fees are required for this site"
+    },
+    "website": null
+  },
+  {
+    "id": "301c60c7-5fef-50f4-bb9e-46d3b13eceb6",
+    "name": "A.T. LOW GAP SHELTER",
+    "latitude": 34.77613,
+    "longitude": -83.8246,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: No water is available\nhttps://www.fs.usda.gov/recarea/conf/recarea/?recid=62815",
+    "saved": false,
+    "sourceID": "{1FFBF3CA-3709-40D9-A72F-0F41E130DFAD}",
+    "details": {
+      "Overview": "Wooden Shelter approximately 3 miles from the parking lot.",
+      "Fees": "No fees are required for this site",
+      "Hours": "Open 24 hours/day",
+      "Water": "No water is available",
+      "Restrooms": "No restroom available",
+      "Directions": "From Helen, take Hwy 75 north to 17A, turn left, stay on this for 3 miles, turn right onto Richard Russell Scenic Highway, travel 8 miles to Hog Pen Gap, take the AT northbound for 3 miles.",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/recarea/conf/recarea/?recid=62815"
+  },
+  {
+    "id": "4023f4c0-5772-5887-a142-4dfc6738964c",
+    "name": "A.T. SPRINGER MOUNTAIN SHELTER",
+    "latitude": 34.62917,
+    "longitude": -84.19289,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{C5BD1546-F49A-4863-BF42-162A6C7C29F4}",
+    "details": {
+      "Overview": "A.T. SPRINGER MOUNTAIN SHELTER (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "85d02594-5594-5e86-95b9-02c9142d16ae",
+    "name": "WOODS FERRY CAMPGROUND",
+    "latitude": 34.70129505,
+    "longitude": -81.45234356,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Yes, drinking water is available from faucets\nhttps://www.fs.usda.gov/r08/francismarionsumter/recreation/woods-ferry-recreation-area",
+    "saved": false,
+    "sourceID": "{74C53932-1F11-44EB-8C81-B70009E291EE}",
+    "details": {
+      "Overview": "All campsites at Woods Ferry are available for reservation on recreation.gov.  Horses are allowed in designated sites.  Woods Ferry campsites cost $7 per night at a standard site and $14 per night at a group site.",
+      "Fees": "Overnight Use:\nSingle Site: $7 per night\nGroup Site: $14 per night",
+      "Hours": "Check in: 2:00 p.m.; Check-out: 12:00 p.m.; Quiet hours are 10:00 p.m. until 6:00 a.m.",
+      "Water": "Yes, drinking water is available from faucets",
+      "Restrooms": "Vault toilet(s)",
+      "Directions": "From Hwy. 72 and Leeds Rd., County 12-25, drive north 1.8 miles. Turn left, at intersection of Leeds Rd., County 12-25, and County Rd. 49 and drive 0.1 miles. Cross over railroad tracks and drive 3.4 miles north to Park Rd., County 12-574. Turn left onto Park Rd., County 12-574, and drive 3.6 miles to the end of the paved road. From Hwy. 9 and County 49, drive south 5.6 miles. Turn right at Park Rd., County 12-574, and drive 3.4 miles, the campground is on the Right.",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/r08/francismarionsumter/recreation/woods-ferry-recreation-area"
+  },
+  {
+    "id": "b01d010b-647f-54fb-a39f-71e2cce298fe",
+    "name": "BALL FIELD CAMPING AREA",
+    "latitude": 34.85388889,
+    "longitude": -84.65388889,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: No\n",
+    "saved": false,
+    "sourceID": "{90B61E96-298B-4DB3-8EA8-6A0F3857C98C}",
+    "details": {
+      "Overview": "BALL FIELD CAMPING AREA (Camping Area)",
+      "Conditions": "An open field with tall grasses in the middle.  Campsites are located along the edge of the field.  High clearance 4x4 vehicles recommended.",
+      "Fees": "No Fee",
+      "Hours": "24/7",
+      "Reservations": "N/A",
+      "Water": "No",
+      "Restrooms": "No",
+      "Activities": "CAMPING, TENT | CAMPING, VEHICLE | HIKING"
+    },
+    "website": null
+  },
+  {
+    "id": "e2836ad1-53a4-5fd9-9466-ee703fa450b1",
+    "name": "AMMONS BRANCH CAMP",
+    "latitude": 35.02198941,
+    "longitude": -83.14556484,
+    "kind": "Developed",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\nhttps://www.fs.usda.gov/r08/northcarolina/recreation/ammons-branch-campground",
+    "saved": false,
+    "sourceID": "{CD123737-B744-4C75-BDC5-FC8F87A11175}",
+    "details": {
+      "Overview": "AMMONS BRANCH CAMP (Campground)",
+      "Fees": "No fees are required for this site"
+    },
+    "website": "https://www.fs.usda.gov/r08/northcarolina/recreation/ammons-branch-campground"
+  },
+  {
+    "id": "bb680381-4cd2-52c5-9c20-eac644bff947",
+    "name": "COLLINS CREEK",
+    "latitude": 34.4711406,
+    "longitude": -81.52470985,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Yes, drinking water is available from faucets\nhttps://www.fs.usda.gov/r08/francismarionsumter/recreation/collins-creek-seasonal-camp",
+    "saved": false,
+    "sourceID": "{9246743E-D26A-4E31-94C4-8D7837B271E5}",
+    "details": {
+      "Overview": "Collins Creek Seasonal Camp is part of the Enoree Ranger District of the Francis Marion & Sumter National Forests, managed by the U.S. Department of Agriculture's Forest Service.\nThis site is opened seasonally in April for Turkey hunting season. Then opened again from September through December for Deer hunting season. It is closed January through March and May through beginning of September.\nThis camp offers a rustic setting, ideal for camping while enjoying the opportunities to hunt the area. The surrounding forest environment sustains abundant wildlife populations, resulting in some of the most desirable hunting areas in the state.\nThere are other recreation opportunities nearby. Brazzlemens Bridge Ramp, located 5.8 miles south of the campground, is a great place to launch a boat and go fishing.",
+      "Fees": "Overnight Use:\nSingle Site: $5 per night, $50 per month, $150 for September-December season",
+      "Hours": "Check in: 2:00 p.m.; Check-out: 12:00 p.m.; Quiet hours are 10:00 p.m. until 6:00 a.m.",
+      "Water": "Yes, drinking water is available from faucets",
+      "Restrooms": "Vault toilet(s)",
+      "Directions": "Collins Creek Seasonal Camp, Union County From Interstate 26 and Highway 121 (exit 72 off interstate) drive north 5.3 miles. Turn right onto Old Whitmire Hwy. (County Rd. 81) drive .4 miles to stop sign. Continue north on County Rd. 81, Brazzelmans Bridge Rd., and drive north 6.9 miles. Turn left onto Abington Rd., County Rd. 45, drive north 2.3 miles. Turn left onto Forest Service Road 393 and drive .3 miles to campground entrance on left. Collins Creek Seasonal Camp, Union County From Whitmire, Hwy. 176 and Hwy. 72 drive east for 2.5 miles. Turn right onto Maybinton Rd., County Rd. 45, and drive 4.4 miles. Turn right onto Forest Service Road 393 and drive .3 miles to campground entrance on left.",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/r08/francismarionsumter/recreation/collins-creek-seasonal-camp"
+  },
+  {
+    "id": "11497156-7dd4-5a68-835b-c3939dcd9f75",
+    "name": "PARSONS MTN LAKE",
+    "latitude": 34.1088908,
+    "longitude": -82.36218282,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{FC31338B-BD3B-478B-A386-EA984A23D7BC}",
+    "details": {
+      "Overview": "PARSONS MTN LAKE (Campground)"
+    },
+    "website": null
+  },
+  {
+    "id": "99a08c5f-4788-59d4-b2a3-ae7261505cd3",
+    "name": "TUMBLING CREEK CG",
+    "latitude": 35.0174,
+    "longitude": -84.4664,
+    "kind": "Developed",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\nhttps://www.fs.usda.gov/r08/cherokee/recreation/tumbling-creek-campground",
+    "saved": false,
+    "sourceID": "{D24070DE-2CC7-4F0D-B503-D8044F37BDD1}",
+    "details": {
+      "Overview": "TUMBLING CREEK CG"
+    },
+    "website": "https://www.fs.usda.gov/r08/cherokee/recreation/tumbling-creek-campground"
+  },
+  {
+    "id": "aaa79730-309a-5604-9643-7c50eef31c19",
+    "name": "UPPER CHATTAHOOCHEE  RIVER CAMPGROUND",
+    "latitude": 34.78694,
+    "longitude": -83.78287,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{739EA13C-9C61-4D3D-8EEB-F72C531A25EA}",
+    "details": {
+      "Overview": "UPPER CHATTAHOOCHEE  RIVER CAMPGROUND (Campground)",
+      "Fees": "Overnight Use:\nSingle Site: $12 per night",
+      "Directions": "Turn right onto Bridge Creek Rd. and go 2.0 miles."
+    },
+    "website": null
+  },
+  {
+    "id": "34fc52eb-b577-5c24-8546-f111090effc3",
+    "name": "A.T. BLOOD MOUNTAIN SHELTER",
+    "latitude": 34.740111,
+    "longitude": -83.937463,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{2BF7ACEF-7014-4CE7-A3D8-CFF4CD2780A4}",
+    "details": {
+      "Overview": "A.T. BLOOD MOUNTAIN SHELTER (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "a4377c3b-92c7-56de-8dc8-66a439831d50",
+    "name": "COOPER CREEK CAMPGROUND",
+    "latitude": 34.76555556,
+    "longitude": -84.06583333,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\nhttps://www.fs.usda.gov/r08/chattahoochee-oconee/recreation/cooper-creek-recreation-area",
+    "saved": false,
+    "sourceID": "{32EF62A6-0E89-4940-A0E8-21E1DF2AEF04}",
+    "details": {
+      "Overview": "Cooper Creek Campground is located in the Chattahoochee-Oconee National Forest along the banks of Cooper Creek in the North Georgia Mountains. The Campground offers many recreation activities including camping, hiking, trout fishing, and hunting. The campground is well kept and is the perfect place for both weekend getaways or extended stay. Most of the campsites are fairly spaced apart.",
+      "Fees": "Overnight Use:\nPeak Season (April 01 - October 31):\nSingle Site: $15 per night  peak season\nDouble Site: $30 per night  peak season\nNon-Peak Season (November 01 - December 31):\nSingle Site: $7.50 per night\nDouble Site: $15 per night"
+    },
+    "website": "https://www.fs.usda.gov/r08/chattahoochee-oconee/recreation/cooper-creek-recreation-area"
+  },
+  {
+    "id": "bba0f0af-80ed-5cc4-a181-dac02ded5525",
+    "name": "A.T. STOVER CREEK SHELTER",
+    "latitude": 34.6503,
+    "longitude": -84.19722,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{B1F65074-1CC6-4B92-909F-6BA9DD434AA6}",
+    "details": {
+      "Overview": "A.T. STOVER CREEK SHELTER (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "5e63d9c7-c23d-58e4-ba1b-bdacf8c5bdfd",
+    "name": "ROCKY BRANCH",
+    "latitude": 34.43513086,
+    "longitude": -81.32969892,
+    "kind": "Developed",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: No water is available\nhttps://www.fs.usda.gov/r08/francismarionsumter/recreation/rocky-branch-seasonal-campground",
+    "saved": false,
+    "sourceID": "{B24E2895-E3F2-48F0-AD6A-880861908775}",
+    "details": {
+      "Overview": "Rocky Branch Seasonal Camp is part of the Enoree Ranger\nDistrict of the Francis Marion & Sumter National Forests, managed by the U.S. Department of Agriculture's Forest Service. This camp offers a rustic setting ideal for camping, canoeing, and hunting.  The surrounding forest environment sustains abundant wildlife populations resulting in some of the most  desirable hunting in the state.  The campground is open seasonally for hunting, only April for turkey season, then again September through December for deer season.  The surrounding forest environment sustains abundant wildlife populations, resulting in some of the most desirable hunting. There are other recreation opportunities in the area including berry picking, and photography.  There are boat put-ins and fishing opportunities along the Broad River.",
+      "Fees": "No fees are required for this site",
+      "Hours": "Quiet hours are 10:00 p.m. until 6:00 a.m.",
+      "Water": "No water is available",
+      "Restrooms": "No restroom available",
+      "Directions": "From junction Hwy. 72 and Hwy. 215:  Drive south on Hwy. 215, 13.3 miles. Turn right onto Cooper Holmes Rd., (Little River Presbyterian Church is on corner) Forest Service Road  412, and drive 2.2 miles to campground entrance on right.",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/r08/francismarionsumter/recreation/rocky-branch-seasonal-campground"
+  },
+  {
+    "id": "d9ec5ab3-0723-5853-9774-42a65d72e173",
+    "name": "A.T. HAWK MOUNTAIN SHELTER",
+    "latitude": 34.665982,
+    "longitude": -84.136442,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{94A5D401-B198-48C7-97AE-B76EBC714D38}",
+    "details": {
+      "Overview": "A.T. HAWK MOUNTAIN SHELTER (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "4984fafa-a759-5991-b415-d2381b453a8e",
+    "name": "LAKE SINCLAIR REC AREA",
+    "latitude": 33.20833333,
+    "longitude": -83.39527778,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{7F31F409-A395-4528-91B0-F340B3C8A60B}",
+    "details": {
+      "Overview": "LAKE SINCLAIR REC AREA (Campground)",
+      "Fees": "Overnight Use:\nSingle Site: $9 per night\nSingle Site with electric and water hook-ups: $15 per night"
+    },
+    "website": null
+  },
+  {
+    "id": "98e56afd-3b2e-5929-b73d-005779ecef36",
+    "name": "SARAH'S CREEK CAMPGROUND",
+    "latitude": 34.92833333,
+    "longitude": -83.26416667,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{A7D6079C-7662-444F-8AD2-3ECE2A7AC6C1}",
+    "details": {
+      "Overview": "SARAH'S CREEK CAMPGROUND (Campground)",
+      "Fees": "Overnight Use:\nSingle Site: $10 per night"
+    },
+    "website": null
+  },
+  {
+    "id": "ac42a52e-caf9-5ece-aab1-ff3502766277",
+    "name": "A.T. STANDING INDIAN SHELTER",
+    "latitude": 35.039818,
+    "longitude": -83.474869,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{D170D54F-38E5-4992-B2D4-D973A82B4800}",
+    "details": {
+      "Overview": "A.T. STANDING INDIAN SHELTER (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "176de010-5e5d-51c3-9e3f-8c3b3ad30e44",
+    "name": "TALLULAH RIVER",
+    "latitude": 34.9275,
+    "longitude": -83.54472222,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Yes, drinking water is available from a hand pump\n",
+    "saved": false,
+    "sourceID": "{0B1A9543-33F9-48D2-81AF-8FE65114050C}",
+    "details": {
+      "Overview": "TALLULAH RIVER REC (Campground)",
+      "Fees": "Overnight Use:\nSingle Site: $15 per night",
+      "Hours": "Sunday-Saturday 0600-1000",
+      "Water": "Yes, drinking water is available from a hand pump",
+      "Restrooms": "Portable toilet(s)",
+      "Operator": "Chattahoochee Management, Inc"
+    },
+    "website": null
+  },
+  {
+    "id": "7085c699-779a-5e86-8f25-4faa7b7bf919",
+    "name": "A.T. LONG BRANCH SHELTER",
+    "latitude": 35.06997,
+    "longitude": -83.49815,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{125DB909-3B46-4224-8BB5-B7218AF16F48}",
+    "details": {
+      "Overview": "A.T. LONG BRANCH SHELTER (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "742397b2-f0b0-5bcf-872b-5f961bcc87bd",
+    "name": "FIRES CREEK CAMPGROUND",
+    "latitude": 35.087918,
+    "longitude": -83.866733,
+    "kind": "Developed",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: No drinking water is available\nhttps://www.fs.usda.gov/r08/northcarolina/recreation/fires-creek-hunters-camp",
+    "saved": false,
+    "sourceID": "{38E48604-9170-4C7A-A7E2-5A0E9B74E9F5}",
+    "details": {
+      "Overview": "Open year round, includes vault toilet.",
+      "Fees": "No fees are required for this site",
+      "Hours": "Open 24 hours/day",
+      "Water": "No drinking water is available",
+      "Restrooms": "Vault toilet(s)",
+      "Directions": "From Hayesville: From Main Street, take Tusquitee Street (SR 1300) for 1 mile, go about 4.6 miles. Turn right on SR 1344 and go about 1.1 miles.",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/r08/northcarolina/recreation/fires-creek-hunters-camp"
+  },
+  {
+    "id": "7f2dc725-442e-56df-b313-02df6eb19c76",
+    "name": "LICK FORK LAKE",
+    "latitude": 33.73146415,
+    "longitude": -82.0365978,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{22CE6520-E904-46B7-9950-EC5DD379D29A}",
+    "details": {
+      "Overview": "LICK FORK LAKE (Campground)"
+    },
+    "website": null
+  },
+  {
+    "id": "1a1348d6-dace-584c-8251-410f19e64e8d",
+    "name": "LAKE CONASAUGA CAMPGROUND AREA",
+    "latitude": 34.86222222,
+    "longitude": -84.65694444,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{1E42D10D-63CD-48C1-B1CA-9340330D4697}",
+    "details": {
+      "Overview": "LAKE CONASAUGA CAMPGROUND AREA (Campground)",
+      "Fees": "Overnight Use:\nSingle Site: $15 per night",
+      "Hours": "Quiet hours are 10:00 p.m. until 6:00 a.m."
+    },
+    "website": null
+  },
+  {
+    "id": "38bc079c-d86a-51ea-a7a3-13c3c32ff3b0",
+    "name": "JACKRABBIT MOUNTAIN CAMPGROUND",
+    "latitude": 35.010862,
+    "longitude": -83.771971,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Yes, drinking water is available from a hand pump\nhttps://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=48912",
+    "saved": false,
+    "sourceID": "{7DDC8720-ADE8-43B2-BE14-C96E0452F332}",
+    "details": {
+      "Overview": "Open May through October, Jackrabbit Mountain Recreation Area lies on a peninsula of Lake Chatuge. This destination recreation area offers a 96 site campground with flush toilets and showers.  No hookups",
+      "Fees": "Overnight Use:\nSingle Site: $26 per night\nDouble Site: $40 per night",
+      "Hours": "Quiet hours are 10:00 p.m. until 6:00 a.m.",
+      "Water": "Yes, drinking water is available from a hand pump",
+      "Restrooms": "Flush toilet(s)",
+      "Directions": "From Hayesville: take hwy. 64 west 4 miles, right on NC-175 for 3.5 miles, right on Jackrabbit Mountain Rd",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=48912"
+  },
+  {
+    "id": "23fcaf33-b000-5bf9-b90c-7cf63e514775",
+    "name": "NOONTOOTLA DISPERSED AREA",
+    "latitude": 34.695,
+    "longitude": -84.21027778,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{DB97CD8C-3613-4459-9F71-D29E777B54EE}",
+    "details": {
+      "Overview": "NOONTOOTLA DISPERSED AREA (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "4c05932d-8b01-5282-b3fd-9de01f50701d",
+    "name": "PINE GLEN",
+    "latitude": 33.7247323,
+    "longitude": -85.6025974,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: No water is available\nhttps://www.fs.usda.gov/r08/alabama/recreation/pine-glen-recreation-area",
+    "saved": false,
+    "sourceID": "{801AECE8-6583-4357-9CC2-12AD20EB8C33}",
+    "details": {
+      "Overview": "Pine Glen Recreation Area offers camping sites for 21 campsites, cooking grills, sanitary facilities, fishing, hiking, and access to the Pinhoti Trail. Use of Pine Glen Recreation Area is on a first come, first serve basis. It's a favorite with hunters because it is centrally located in the Choccolocco Wildlife Management Area.",
+      "Fees": "Overnight Use:\nSingle Site: $3 per night",
+      "Hours": "Check in: 2:00 p.m.; Check-out: 12:00 p.m.; Quiet hours are 10:00 p.m. until 6:00 a.m.",
+      "Water": "No water is available",
+      "Restrooms": "Vault toilet(s)",
+      "Directions": "From the intersection of HWY 78 and FS Road 500 travel north on FS Road 500 for approximately 7 miles to campground entrance.",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/r08/alabama/recreation/pine-glen-recreation-area"
+  },
+  {
+    "id": "b2123fa1-93df-5919-9058-6443f427a89e",
+    "name": "LAKE CONASAUGA OVERFLOW",
+    "latitude": 34.85722222,
+    "longitude": -84.64972222,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{610B99B4-B587-4388-A52A-BC99877749FD}",
+    "details": {
+      "Overview": "LK CONASAUGA OVERFLOW CAMPGROUND (Campground)",
+      "Fees": "Overnight Use:\nSingle Site: $8 per night"
+    },
+    "website": null
+  },
+  {
+    "id": "775de8cb-e8ea-55a4-9bd8-e14ff3ff7c0d",
+    "name": "LAKE WINFIELD SCOTT CAMPGROUND",
+    "latitude": 34.73916667,
+    "longitude": -83.97027778,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{4B6C00D4-CBB4-49DE-9CFC-4C54F09D3882}",
+    "details": {
+      "Overview": "LAKE WINFIELD SCOTT CAMPGROUND (Campground)",
+      "Fees": "Overnight Use:\nSingle Site: $24 per night\nSingle Site with electric hook-up: $35 per night\nDouble Site: $48 per night\nGroup Site: $85 per night"
+    },
+    "website": null
+  },
+  {
+    "id": "14851e5a-8d12-511c-8d07-b301fbd7609d",
+    "name": "WILDCAT CAMPGROUND #1",
+    "latitude": 34.8275,
+    "longitude": -83.61888889,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{A932252F-3656-4334-8152-BF631A07E827}",
+    "details": {
+      "Overview": "WILDCAT CAMPGROUND #1 (Campground)",
+      "Fees": "Overnight Use:\nSingle Site: $10 per night"
+    },
+    "website": null
+  },
+  {
+    "id": "7c2a77dd-23d3-5f89-a14e-375a4bdf1177",
+    "name": "A.T. CARTER GAP SHELTER",
+    "latitude": 35.00097222,
+    "longitude": -83.49652777,
+    "kind": "Unknown",
+    "cost": "Free",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{FC3596C4-C3FB-484F-AAD0-23CE3C801840}",
+    "details": {
+      "Overview": "A.T. CARTER GAP SHELTER (Camping Area)"
+    },
+    "website": null
+  },
+  {
+    "id": "0a1819ab-9d8c-560c-8d0b-ba9bf4cc977f",
+    "name": "BRICK HOUSE",
+    "latitude": 34.44834854,
+    "longitude": -81.70728749,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: No water is available\nhttps://www.fs.usda.gov/r08/francismarionsumter/recreation/brick-house-campground",
+    "saved": false,
+    "sourceID": "{DCE8FE30-CF58-400A-BBB0-A3912080345E}",
+    "details": {
+      "Overview": "Brick House Campground is part of the Enoree Ranger District of the Francis Marion & Sumter National Forests, managed by the U.S. Department of Agriculture's Forest Service.\nThis campground offers a primitive setting for camping, while enjoying the natural surroundings.\nThe surrounding forest environment sustains abundant wildlife populations, resulting in some of the most desirable hunting areas in the state. Other recreational opportunities in the area include hiking the Enoree Passage of the Palmetto Trail, horse riding on the 31-mile Buncombe Horse Trail, riding an OHV on the 24 miles of Enoree OHV Trail, wildlife viewing, photography, biking, and other outdoor activities.  Please note, you will need to bring your own bike, ATV (less than 50\"), dirt bike or horse to enjoy the aforementioned trails.",
+      "Fees": "Overnight Use:\nSingle Site: $5 per night",
+      "Hours": "Check in: 2:00 p.m.; Check-out: 12:00 p.m.; Quiet hours are 10:00 p.m. until 6:00 a.m.",
+      "Water": "No water is available",
+      "Restrooms": "Vault toilet(s)",
+      "Directions": "From 1-26 take the Joanna/Whitmire exit (66).  Go towards Whitmire about 3.5 miles.  Turn right onto Brick House Road (FS Rd 358).  Drive 0.3 miles to the campground.  You will pass the Buncombe Trailhead on the left before you get to the campground.",
+      "Operator": "US Forest Service"
+    },
+    "website": "https://www.fs.usda.gov/r08/francismarionsumter/recreation/brick-house-campground"
+  },
+  {
+    "id": "56466e1a-ae7c-5863-b27b-44d827056d03",
+    "name": "LAKE RUSSELL RECREATION AREA CAMPGROUND",
+    "latitude": 34.4925,
+    "longitude": -83.50083333,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{86072E0D-C4B1-4DA4-ABF6-511A897C3F48}",
+    "details": {
+      "Overview": "This North Georgia mountain mecca has something for everyone including swimming, camping, picnicking, hiking, biking, fishing and boating.",
+      "Fees": "Overnight Use:\nSingle Site: $24 per night\nDouble Site: $48 per night"
+    },
+    "website": null
+  },
+  {
+    "id": "3bff74a2-26b3-5755-8a6a-65c852fcaf68",
+    "name": "FRANK GROSS RECREATION AREA",
+    "latitude": 34.7025,
+    "longitude": -84.14944444,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{DE002D02-FAB1-49AA-ACAA-92700D7064CA}",
+    "details": {
+      "Overview": "Frank Gross is a U.S. Forest Service Campground located approximately 2 hours north of Atlanta in the North Georgia Mountains of the Chattahoochee National Forest. Frank Gross Campground offers visitors year-round recreation opportunities such as camping, fishing, picnicking, and hiking. Trout fishing is popular here in North Georgia and this campsite adjacent to Rock Creek is an amazing opportunity for avid fisherman.",
+      "Fees": "Overnight Use:\nSingle Site: $8 per night"
+    },
+    "website": null
+  },
+  {
+    "id": "cda0f80e-72fe-539f-b7af-7adfd85bbab1",
+    "name": "VAN HOOK GLADE CAMPGROUND",
+    "latitude": 35.07781266,
+    "longitude": -83.24274733,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\nhttps://www.fs.usda.gov/r08/northcarolina/recreation/van-hook-glade-campground",
+    "saved": false,
+    "sourceID": "{083DEB52-810A-408A-9869-E1C601304777}",
+    "details": {
+      "Overview": "Van Hook Glade is a scenic, secluded campground in the heart of the Nantahala National Forest. Convenient for families and anglers, the campground is in close proximity to hiking trails, scenic views, waterfalls and a nearby lake.",
+      "Fees": "Overnight Use:\nSingle Site: $24 per night\nGroup Site: $30 per night (up to 30 people); $40 per night (up to 25 people)"
+    },
+    "website": "https://www.fs.usda.gov/r08/northcarolina/recreation/van-hook-glade-campground"
+  },
+  {
+    "id": "23fca461-7477-59a0-aa06-5fc146dee003",
+    "name": "DEEP HOLE RECREATION AREA",
+    "latitude": 34.73923,
+    "longitude": -84.14091,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{27EC3F2A-FDD2-4493-8131-284BFC79B4DC}",
+    "details": {
+      "Overview": "Deep Hole Recreation Area is located approximately 2 hours north of Atlanta in the North Georgia Mountains of the Chattahoochee National Forest. Deep Hole offers visitors year-round recreation opportunities such as camping, fishing, picnicking, and a launch area for tubing and kayaking along the Toccoa River.",
+      "Fees": "Overnight Use:\nSingle Site: $15 per night"
+    },
+    "website": null
+  },
+  {
+    "id": "7121ba8e-35c2-5c4c-967f-f8f8166870be",
+    "name": "WEST FORK CAMPGROUND",
+    "latitude": 34.94777778,
+    "longitude": -83.20138889,
+    "kind": "Developed",
+    "cost": "Paid",
+    "notes": "US Forest Service. Water availability: Not reported\n",
+    "saved": false,
+    "sourceID": "{28A72F17-4D4F-41FB-93E9-F743B7B42DD6}",
+    "details": {
+      "Overview": "WESTFORK CAMPGROUND has 5 campsites located in the campground and public access to the Chattooga River W&S on designated paths",
+      "Fees": "Overnight Use:\nSingle Site: $10 per night",
+      "Activities": "CAMPING, TENT"
+    },
+    "website": null
+  },
+  {
+    "id": "7d4fe383-5668-58f4-874f-5dc680c6654f",
+    "name": "Blue Valley Dispersed Camping",
+    "latitude": 35.008368,
+    "longitude": -83.220904,
+    "kind": "Dispersed",
+    "cost": "Free",
+    "notes": "Forest Service lists dispersed camping at this area; verify individual campsites, access and current rules. Fee information: No fee\nhttps://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=48640",
+    "saved": false,
+    "sourceID": "opportunity-48640",
+    "details": {
+      "Overview": "Dispersed camping in the Blue Valley area. Approximately 22 dispersed sites are available, and most have fire rings and picnic tables. A pit toilet is available. Please pack in and pack out. Wilson Lake is a short distance away offering fishing, swimming, a short trail, and wildlife viewing and birding.",
+      "Fees": "No fee",
+      "Reservations": "No Reservations.  First come, first served.  14 day maximum stay",
+      "Restrictions": "Primtive camping with pack in, pack out",
+      "Status": "open"
+    },
+    "website": "https://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=48640"
+  },
+  {
+    "id": "66df27e8-14ac-584b-875c-a36973cff3e2",
+    "name": "Fires Creek Hunters Camp",
+    "latitude": 35.087292,
+    "longitude": -83.866882,
+    "kind": "Dispersed",
+    "cost": "Unknown",
+    "notes": "Forest Service lists dispersed camping at this area; verify individual campsites, access and current rules. Fee information: Not reported\nhttps://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=49344",
+    "saved": false,
+    "sourceID": "opportunity-49344",
+    "details": {
+      "Overview": ".",
+      "Status": "open"
+    },
+    "website": "https://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=49344"
+  },
+  {
+    "id": "7f701325-4dda-5934-8503-ffc80f24c084",
+    "name": "Hurricane Creek Horse & Primitive Campground",
+    "latitude": 35.055268,
+    "longitude": -83.510127,
+    "kind": "Dispersed",
+    "cost": "Unknown",
+    "notes": "Forest Service lists dispersed camping at this area; verify individual campsites, access and current rules. Fee information: $6 per camping unit on a first come, first serve basis\nhttps://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=48672",
+    "saved": false,
+    "sourceID": "opportunity-48672",
+    "details": {
+      "Overview": "This primitive camping area is located in the midst of a multitude of trails for hikers and horseback riders. A horse camp Is available with stalls. A vault toilet and fire rings are available. Access to horse trails is available directly from the horse camp. Big and small game hunting occurs in the surrounding area.",
+      "Fees": "$6 per camping unit on a first come, first serve basis",
+      "Restrictions": "Horses are permitted only in the horse camp area and on trails.  Fire are permitted only in fire rings.  No camping within 50 feet of water.",
+      "Status": "open"
+    },
+    "website": "https://www.fs.usda.gov/recarea/nfsnc/recarea/?recid=48672"
+  },
+  {
+    "id": "8516f884-8700-50c8-a0b6-0e2a9303db8c",
+    "name": "Ball Field Dispersed Camping Area",
+    "latitude": 34.8558,
+    "longitude": -84.657989,
+    "kind": "Dispersed",
+    "cost": "Unknown",
+    "notes": "Forest Service lists dispersed camping at this area; verify individual campsites, access and current rules. Fee information: Free\nhttps://www.fs.usda.gov/recarea/conf/recarea/?recid=10456",
+    "saved": false,
+    "sourceID": "opportunity-10456",
+    "details": {
+      "Overview": "A large grassy field located approximately 1 mile from Lake Conasauga Recreation area.  Primitive camping--no amenities.  Campers may utilitize Lake Conasauga recreation opportunities by parking in the picnic area parking lot, which has a $5 parking fee, or the boat ramp parking area.  Emery Creek trail departs from the Ball Field, and Tearbritches Trailhead is just across the road for those interested in Cohutta Wilderness hiking.\nEmery Creek Trail map",
+      "Fees": "Free",
+      "Status": "open"
+    },
+    "website": "https://www.fs.usda.gov/recarea/conf/recarea/?recid=10456"
+  }
+]

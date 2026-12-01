@@ -1,0 +1,86 @@
+name: Build and publish CampQuest Maps
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: campquest-maps-build
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 150
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_26.1.app/Contents/Developer
+      LANG: en_US.UTF-8
+      LANGUAGE: en_US.UTF-8
+      LC_ALL: en_US.UTF-8
+    steps:
+      - name: Check out public build resources
+        uses: actions/checkout@v4
+        with:
+          path: feed
+      - name: Check out CoMaps
+        uses: actions/checkout@v4
+        with:
+          repository: comaps/comaps
+          ref: 5b1d9b7ced94b865592317da430cce53ec554a06
+          path: comaps
+      - name: Install upstream dependencies
+        run: |
+          brew install qt optipng
+          pip3 install 'protobuf<3.21' --break-system-packages
+          xcodebuild -downloadComponent metalToolchain
+          xcodebuild -downloadPlatform iOS
+      - name: Check out source modules
+        working-directory: comaps
+        run: git submodule update --depth 1 --init --recursive --jobs 8
+      - name: Prepare CampQuest customizations
+        run: |
+          mkdir -p feed/campquest-build/ios/CampQuest/Assets.xcassets/AppIcon.appiconset
+          cp feed/community-sites.json feed/campquest-build/ios/CampQuest/community-sites.json
+          cp feed/icon.png feed/campquest-build/ios/CampQuest/Assets.xcassets/AppIcon.appiconset/AppIcon.png
+          (cd feed/campquest-build && python3 -m unittest discover -s tests -v)
+          cd comaps
+          git apply --check ../feed/campquest-build/patches/comaps-camping-lists.patch
+          git apply ../feed/campquest-build/patches/comaps-camping-lists.patch
+          python3 ../feed/campquest-build/scripts/prepare_comaps.py .
+          python3 ../feed/campquest-build/scripts/export_comaps_camps.py ../camping-lists
+      - name: Configure
+        working-directory: comaps
+        run: ./configure.sh
+      - name: Build unsigned iPhone app
+        working-directory: comaps
+        run: |
+          xcodebuild build -workspace xcode/CoMaps.xcworkspace -scheme CoMaps -configuration Release \
+            -destination 'generic/platform=iOS' -derivedDataPath build CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=NO
+      - name: Package IPA
+        working-directory: comaps
+        run: |
+          mkdir Payload
+          cp -R build/Build/Products/Release-iphoneos/CoMaps.app Payload/
+          cp -R ../camping-lists Payload/CoMaps.app/CampQuestCamps
+          /usr/libexec/PlistBuddy -c 'Set :CFBundleDisplayName CampQuest Maps' Payload/CoMaps.app/Info.plist
+          zip -qry CoMaps-navigation-foundation.ipa Payload
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: CampQuest-Maps-unsigned
+          path: comaps/CoMaps-navigation-foundation.ipa
+      - name: Publish release and update source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="navigation-build-${GITHUB_RUN_NUMBER}"
+          gh release create "$TAG" comaps/CoMaps-navigation-foundation.ipa --repo "$GITHUB_REPOSITORY" --latest=false --title "CampQuest Maps build ${GITHUB_RUN_NUMBER}" --notes 'Unsigned CoMaps-based build. Sign with your own credentials. Test offline maps, routes and campsite lists on your device before relying on them. CoMaps is Apache-2.0; map data © OpenStreetMap contributors. Camping reports require independent confirmation.'
+          cd feed
+          git config user.name 'CampQuest Builds'
+          git config user.email 'campquest@users.noreply.github.com'
+          git pull --rebase origin main
+          cd ..
+          export CAMPQUEST_MAPS_RELEASE_URL="https://github.com/${GITHUB_REPOSITORY}/releases/download/${TAG}/CoMaps-navigation-foundation.ipa"
+          python3 feed/campquest-build/scripts/publish_comaps_feed.py
+          cd feed
+          git add source.json
+          git commit -m "Publish CampQuest Maps build ${GITHUB_RUN_NUMBER}"
+          git push origin HEAD:main
