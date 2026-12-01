@@ -1,3 +1,103 @@
+diff --git a/iphone/CoreApi/CoreApi/Bookmarks/MWMBookmarksManager.mm b/iphone/CoreApi/CoreApi/Bookmarks/MWMBookmarksManager.mm
+index 86ef65d..0cfd3bc 100644
+--- a/iphone/CoreApi/CoreApi/Bookmarks/MWMBookmarksManager.mm
++++ b/iphone/CoreApi/CoreApi/Bookmarks/MWMBookmarksManager.mm
+@@ -106,6 +106,9 @@ static KmlFileType convertFileTypeToCore(MWMKmlFileType fileType) {
+ @property(nonatomic) NSURL * shareCategoryURL;
+ @property(nonatomic) NSInteger lastSearchId;
+ @property(nonatomic) NSInteger lastSortId;
++@property(nonatomic) NSMutableArray<NSURL *> * campQuestPendingFiles;
++@property(nonatomic) NSURL * campQuestCurrentFile;
++@property(nonatomic) BOOL campQuestImportStarted;
+ 
+ @end
+ 
+@@ -163,6 +166,7 @@ static KmlFileType convertFileTypeToCore(MWMKmlFileType fileType) {
+       if (!self)
+         return;
+       self.areBookmarksLoaded = YES;
++      [self startCampQuestImportsIfNeeded];
+       [self loopObservers:^(id<MWMBookmarksObserver> observer) {
+         if ([observer respondsToSelector:@selector(onBookmarksLoadFinished)])
+           [observer onBookmarksLoadFinished];
+@@ -174,6 +178,7 @@ static KmlFileType convertFileTypeToCore(MWMKmlFileType fileType) {
+     bookmarkCallbacks.m_onFileSuccess = [wSelf](std::string const & filePath,
+                                                 bool isTemporaryFile) {
+       __strong __typeof(self) self = wSelf;
++      [self finishCampQuestImport:[NSString stringWithUTF8String:filePath.c_str()] success:YES];
+       [self loopObservers:^(id<MWMBookmarksObserver> observer) {
+         if ([observer respondsToSelector:@selector(onBookmarksFileLoadSuccess)])
+           [observer onBookmarksFileLoadSuccess];
+@@ -184,6 +189,7 @@ static KmlFileType convertFileTypeToCore(MWMKmlFileType fileType) {
+     __weak auto wSelf = self;
+     bookmarkCallbacks.m_onFileError = [wSelf](std::string const & filePath, bool isTemporaryFile) {
+       __strong __typeof(self) self = wSelf;
++      [self finishCampQuestImport:[NSString stringWithUTF8String:filePath.c_str()] success:NO];
+       [self loopObservers:^(id<MWMBookmarksObserver> observer) {
+         if ([observer respondsToSelector:@selector(onBookmarksFileLoadError)])
+           [observer onBookmarksFileLoadError];
+@@ -193,6 +199,61 @@ static KmlFileType convertFileTypeToCore(MWMKmlFileType fileType) {
+   self.bm.SetAsyncLoadingCallbacks(std::move(bookmarkCallbacks));
+ }
+ 
++// Import the bundled reports once, sequentially, after the user's bookmarks load.
++// Persist each success so an interrupted import resumes without duplicating lists.
++- (void)startCampQuestImportsIfNeeded
++{
++  if (self.campQuestImportStarted)
++    return;
++  self.campQuestImportStarted = YES;
++  NSURL * directory = [NSBundle.mainBundle.resourceURL URLByAppendingPathComponent:@"CampQuestCamps" isDirectory:YES];
++  NSArray<NSURL *> * files = [NSFileManager.defaultManager contentsOfDirectoryAtURL:directory includingPropertiesForKeys:nil options:0 error:nil];
++  self.campQuestPendingFiles = [NSMutableArray array];
++  NSUserDefaults * defaults = NSUserDefaults.standardUserDefaults;
++  NSMutableSet<NSString *> * existing = [NSMutableSet set];
++  for (MWMBookmarkGroup * category in [self sortedUserCategories])
++    [existing addObject:category.title];
++  for (NSURL * url in [files sortedArrayUsingComparator:^NSComparisonResult(NSURL * a, NSURL * b) {
++    return [a.lastPathComponent compare:b.lastPathComponent];
++  }])
++  {
++    if (![url.pathExtension.lowercaseString isEqualToString:@"kmz"])
++      continue;
++    NSString * key = [@"CampQuest.imported." stringByAppendingString:url.lastPathComponent];
++    NSString * group = [url.URLByDeletingPathExtension.lastPathComponent stringByReplacingOccurrencesOfString:@"CampQuest-" withString:@""];
++    NSString * title = [@"CampQuest camping reports — " stringByAppendingString:group];
++    if ([defaults boolForKey:key] || [existing containsObject:title])
++    {
++      [defaults setBool:YES forKey:key];
++      continue;
++    }
++    [self.campQuestPendingFiles addObject:url];
++  }
++  [self loadNextCampQuestImport];
++}
++
++- (void)loadNextCampQuestImport
++{
++  if (self.campQuestCurrentFile || self.campQuestPendingFiles.count == 0)
++    return;
++  self.campQuestCurrentFile = self.campQuestPendingFiles.firstObject;
++  [self.campQuestPendingFiles removeObjectAtIndex:0];
++  [self loadBookmarkFile:self.campQuestCurrentFile];
++}
++
++- (void)finishCampQuestImport:(NSString *)path success:(BOOL)success
++{
++  if (!self.campQuestCurrentFile || ![self.campQuestCurrentFile.path isEqualToString:path])
++    return;
++  if (success)
++  {
++    NSString * key = [@"CampQuest.imported." stringByAppendingString:self.campQuestCurrentFile.lastPathComponent];
++    [NSUserDefaults.standardUserDefaults setBool:YES forKey:key];
++  }
++  self.campQuestCurrentFile = nil;
++  dispatch_async(dispatch_get_main_queue(), ^{ [self loadNextCampQuestImport]; });
++}
++
+ #pragma mark - Bookmarks loading
+ 
+ - (BOOL)areBookmarksLoaded
 diff --git a/iphone/Maps/Bookmarks/Categories/BMCModels.swift b/iphone/Maps/Bookmarks/Categories/BMCModels.swift
 index e29ba58..ba4ab3b 100644
 --- a/iphone/Maps/Bookmarks/Categories/BMCModels.swift
