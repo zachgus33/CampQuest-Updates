@@ -1,6 +1,11 @@
 name: Build and publish CampQuest Maps
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'campquest-build/**'
+      - '.github/workflows/navigation.yml'
 permissions:
   contents: write
 concurrency:
