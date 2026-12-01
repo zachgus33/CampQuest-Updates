@@ -4,29 +4,6 @@
   "sourceURL": "https://raw.githubusercontent.com/zachgus33/CampQuest-Updates/main/source.json",
   "apps": [
     {
-      "name": "CampQuest",
-      "bundleIdentifier": "com.campquest.app",
-      "developerName": "CampQuest",
-      "subtitle": "Find your next place outdoors",
-      "localizedDescription": "Offline camping maps, saved spots, and trip tracking.",
-      "iconURL": "https://raw.githubusercontent.com/zachgus33/CampQuest-Updates/main/icon.png",
-      "tintColor": "294d3d",
-      "version": "1.0.35",
-      "versionDate": "2026-12-01T13:51:23Z",
-      "downloadURL": "https://raw.githubusercontent.com/zachgus33/CampQuest-Updates/main/CampQuest.ipa",
-      "size": 9110211,
-      "versions": [
-        {
-          "version": "1.0.35",
-          "date": "2026-12-01T13:51:23Z",
-          "downloadURL": "https://raw.githubusercontent.com/zachgus33/CampQuest-Updates/main/CampQuest.ipa",
-          "size": 9110211,
-          "localizedDescription": "Latest CampQuest build. Sign with your own Apple developer certificate.",
-          "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
       "name": "CampQuest Maps",
       "bundleIdentifier": "com.campquest.navigation",
       "developerName": "CampQuest / CoMaps contributors",
